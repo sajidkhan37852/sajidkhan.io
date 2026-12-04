@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sajid Sami Khan Portfolio</title>
+<meta name="description" content="Sajid Sami Khan, Global Operations Leader with 17+ years in international travel operations across flights, hotels, car rentals and vacation rentals, customer experience and service delivery.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Layout idea: executive profile. Navy panels open and close the page, white content sections in between, gold marks achievements and actions. */
+  --bg: #F5F7FA;
+  --surface: #FFFFFF;
+  --ink: #132033;
+  --muted: #586478;
+  --rule: #E1E6ED;
+  --navy: #0E2A4B;
+  --navy-2: #163A63;
+  --navy-ink: #F3F6FA;
+  --navy-muted: #B3C1D3;
+  --navy-rule: #29496F;
+  --gold: #B7862C;
+  --gold-bright: #E3B451;
+  --gold-soft: #F7EDD6;
+  --tint: #EAF0F7;
+  --font: "Libre Franklin", "Franklin Gothic Medium", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --gutter: clamp(16px, 4vw, 40px);
+  --maxw: 1160px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0A1424;
+    --surface: #101D31;
+    --ink: #E7EDF5;
+    --muted: #9DAABD;
+    --rule: #1F3048;
+    --navy: #0F2848;
+    --navy-2: #173A63;
+    --navy-rule: #2A4A70;
+    --gold: #E3B451;
+    --gold-soft: #2B2614;
+    --tint: #13243B;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0A1424;
+  --surface: #101D31;
+  --ink: #E7EDF5;
+  --muted: #9DAABD;
+  --rule: #1F3048;
+  --navy: #0F2848;
+  --navy-2: #173A63;
+  --navy-rule: #2A4A70;
+  --gold: #E3B451;
+  --gold-soft: #2B2614;
+  --tint: #13243B;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 1rem; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { margin: 0; text-wrap: balance; line-height: 1.2; }
+p { margin: 0; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+img, svg { max-width: 100%; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--gold-bright); outline-offset: 3px; border-radius: 4px; }
+.icon { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--gold-bright); color: #14202E; padding: 8px 14px; font-weight: 700; z-index: 50; border-radius: 4px; }
+.skip:focus { left: 8px; }
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--gutter); }
+.num { font-variant-numeric: tabular-nums; }
+
+/* ---------- Top navigation ---------- */
+.topnav { position: sticky; top: 0; z-index: 20; background: var(--surface); border-bottom: 1px solid var(--rule); }
+.topnav .wrap { display: flex; align-items: center; gap: 20px; min-height: 64px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.05rem; text-decoration: none; white-space: nowrap; }
+.brand-badge { width: 34px; height: 34px; object-fit: cover; border: 2px solid var(--gold-bright); border-radius: 50%; display: grid; place-items: center; background: var(--navy); color: var(--gold-bright); font-size: .8rem; font-weight: 800; letter-spacing: .02em; }
+.links { display: flex; gap: 22px; margin-left: auto; }
+.links a { text-decoration: none; font-weight: 500; font-size: .95rem; color: var(--muted); padding: 6px 0; border-bottom: 2px solid transparent; }
+.links a:hover { color: var(--ink); border-bottom-color: var(--gold); }
+.nav-cta { text-decoration: none; font-weight: 700; font-size: .92rem; padding: 9px 16px; border-radius: 6px; background: var(--navy); color: var(--navy-ink); white-space: nowrap; }
+.nav-cta:hover { background: var(--navy-2); }
+
+/* ---------- Buttons ---------- */
+.btn { display: inline-flex; align-items: center; gap: 10px; font: 700 1rem/1.2 var(--font); padding: 13px 22px; border-radius: 6px; text-decoration: none; cursor: pointer; border: 1.5px solid transparent; }
+.btn .icon { width: 18px; height: 18px; }
+.btn-gold { background: var(--gold-bright); color: #14202E; }
+.btn-gold:hover { background: #EEC66B; }
+.btn-gold:focus-visible { outline-color: var(--navy-ink); }
+.btn-line { border-color: var(--navy-rule); color: var(--navy-ink); background: transparent; }
+.btn-line:hover { border-color: var(--navy-muted); background: rgba(255,255,255,.04); }
+
+/* ---------- Hero ---------- */
+.hero { background: var(--navy); color: var(--navy-ink); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 64px); align-items: center; padding-top: clamp(40px, 6vw, 80px); padding-bottom: clamp(40px, 6vw, 80px); }
+.identity { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.avatar { width: 128px; height: 128px; object-fit: cover; border-radius: 50%; display: grid; place-items: center; background: var(--navy-2); border: 3px solid var(--gold-bright); box-shadow: 0 0 0 6px rgba(227,180,81,.14); font-weight: 800; font-size: 2rem; color: var(--navy-ink); letter-spacing: .01em; flex: none; }
+.avail { display: inline-flex; align-items: center; gap: 8px; font-size: .9rem; font-weight: 600; padding: 6px 12px 6px 10px; border-radius: 99px; background: rgba(227,180,81,.12); border: 1px solid rgba(227,180,81,.35); color: var(--gold-bright); }
+.avail i { width: 8px; height: 8px; border-radius: 50%; background: #5BD69A; box-shadow: 0 0 0 3px rgba(91,214,154,.22); }
+.hero h1 { margin-top: 22px; font-size: clamp(2.5rem, 6.4vw, 4.6rem); font-weight: 800; letter-spacing: -.025em; line-height: 1.02; }
+.hero .title { margin-top: 12px; font-size: clamp(1.15rem, 2.3vw, 1.45rem); font-weight: 600; color: var(--gold-bright); }
+.hero .summary { margin-top: 16px; max-width: 36em; color: var(--navy-muted); font-size: 1.08rem; }
+.hero .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.quick { display: flex; flex-wrap: wrap; gap: 10px 24px; margin-top: 28px; color: var(--navy-muted); font-size: .95rem; }
+.quick span { display: inline-flex; align-items: center; gap: 8px; }
+.quick .icon { width: 18px; height: 18px; color: var(--gold-bright); }
+
+.glance { background: var(--surface); color: var(--ink); border-radius: 12px; padding: 24px; box-shadow: 0 24px 60px -24px rgba(0,0,0,.45); border-top: 4px solid var(--gold-bright); }
+.glance h2 { font-size: 1.05rem; font-weight: 700; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.glance h2 small { font-weight: 500; font-size: .85rem; color: var(--muted); }
+.glance dl { margin: 14px 0 0; display: grid; }
+.glance dl div { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 12px; padding: 11px 0; border-top: 1px solid var(--rule); }
+.glance dt { color: var(--muted); font-size: .9rem; }
+.glance dd { margin: 0; font-weight: 600; font-size: .96rem; line-height: 1.4; }
+
+.focus { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.focus li { font-size: .9rem; font-weight: 600; padding: 5px 12px; border-radius: 99px; border: 1px solid var(--navy-rule); color: var(--navy-ink); }
+.comp-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.comp-group { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 22px; }
+.comp-group .gh { display: flex; align-items: center; gap: 12px; }
+.comp-group .ic { width: 42px; height: 42px; border-radius: 50%; background: var(--navy); color: var(--gold-bright); display: grid; place-items: center; flex: none; }
+.comp-group h3 { font-size: 1.15rem; font-weight: 700; }
+.comp-group ul { margin-top: 14px; }
+.comp-group li { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 10px; padding: 9px 0; border-top: 1px solid var(--rule); font-weight: 500; font-size: .96rem; line-height: 1.4; }
+.comp-group li .icon { width: 16px; height: 16px; color: var(--gold); stroke-width: 2.6; margin-top: 2px; }
+
+.products-row { padding-top: 0 !important; }
+.products-row p { color: var(--muted); font-size: .92rem; }
+.products { display: flex; flex-wrap: wrap; gap: 10px; }
+.products li { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 99px; background: var(--tint); font-weight: 700; font-size: .98rem; }
+.products li .icon { width: 19px; height: 19px; color: var(--gold); }
+.employers .products { gap: 10px; }
+.employers .products li { font-size: .96rem; font-weight: 700; opacity: 1; letter-spacing: 0; }
+
+/* Value */
+.values { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.value-card { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 24px; display: grid; gap: 10px; align-content: start; }
+.value-card .ic { width: 46px; height: 46px; border-radius: 50%; background: var(--navy); color: var(--gold-bright); display: grid; place-items: center; }
+.value-card h3 { font-size: 1.15rem; font-weight: 700; margin-top: 4px; }
+.value-card > p { color: var(--muted); }
+.value-card .proof { display: flex; gap: 10px; align-items: flex-start; margin-top: 6px; padding-top: 12px; border-top: 1px dashed var(--rule); color: var(--ink); font-size: .94rem; }
+.value-card .proof .icon { width: 18px; height: 18px; color: var(--gold); stroke-width: 2.6; margin-top: 3px; }
+.fit-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 18px; margin-top: 18px; }
+.fit { margin-top: 16px; display: grid; gap: 10px; }
+.fit li { display: flex; gap: 12px; align-items: center; padding: 10px 14px; border-radius: 8px; background: var(--tint); font-weight: 600; font-size: .96rem; }
+.fit li .icon { width: 20px; height: 20px; color: var(--gold); }
+.steps { margin-top: 16px; display: grid; gap: 14px; }
+.steps li { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 14px; align-items: start; }
+.steps .n { width: 36px; height: 36px; border-radius: 50%; background: var(--navy); color: var(--gold-bright); display: grid; place-items: center; font-weight: 800; }
+.steps b { display: block; font-weight: 700; }
+.steps li span:not(.n) { display: block; color: var(--muted); font-size: .95rem; margin-top: 2px; }
+/* Card fills follow the section background */
+.alt .value-card, .alt .panel, .alt .comp-group, .alt .role, .alt .skillset, .alt .cred { background: var(--bg); }
+.block:not(.alt) .metric, .block:not(.alt) .project { background: var(--surface); }
+
+/* Employers strip */
+.employers { background: var(--surface); border-bottom: 1px solid var(--rule); }
+.employers .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 40px; padding-top: 22px; padding-bottom: 22px; }
+.employers p { color: var(--muted); font-size: .92rem; }
+.employers ul { display: flex; flex-wrap: wrap; gap: 10px 36px; }
+.employers li { font-weight: 800; font-size: 1.15rem; letter-spacing: -.01em; color: var(--ink); opacity: .82; }
+
+/* ---------- Sections ---------- */
+section.block { padding: clamp(56px, 8vw, 96px) 0; }
+section.block.alt { background: var(--surface); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.head { max-width: 46em; margin-bottom: clamp(28px, 4vw, 44px); }
+.head h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); font-weight: 800; letter-spacing: -.02em; }
+.head h2::after { content: ""; display: block; width: 48px; height: 4px; background: var(--gold); border-radius: 2px; margin-top: 14px; }
+.head p { margin-top: 14px; color: var(--muted); font-size: 1.08rem; }
+
+/* About */
+.about { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.4fr); gap: clamp(28px, 5vw, 64px); align-items: start; }
+.about .intro { font-size: 1.2rem; line-height: 1.55; font-weight: 500; }
+.about .intro + p { margin-top: 16px; color: var(--muted); }
+.facts-mini { margin-top: 24px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.facts-mini div { background: var(--tint); border-radius: 8px; padding: 14px 16px; }
+.facts-mini b { display: block; font-size: 1.5rem; font-weight: 800; line-height: 1.1; }
+.facts-mini span { font-size: .9rem; color: var(--muted); }
+.summary-list { display: grid; gap: 14px; }
+.summary-list li { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 16px; background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 18px 20px; }
+.summary-list .ic { width: 44px; height: 44px; border-radius: 10px; background: var(--gold-soft); color: var(--gold); display: grid; place-items: center; }
+.summary-list h3 { font-size: 1.05rem; font-weight: 700; }
+.summary-list p { margin-top: 4px; color: var(--muted); font-size: .97rem; }
+
+/* Metrics */
+.metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.metric { background: var(--bg); border: 1px solid var(--rule); border-radius: 10px; padding: 22px 20px 20px; position: relative; overflow: hidden; }
+.metric::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--gold); }
+.metric b { display: block; font-size: clamp(2.1rem, 3.6vw, 2.75rem); font-weight: 800; letter-spacing: -.03em; line-height: 1; color: var(--ink); }
+.metric b small { font-size: .55em; font-weight: 700; margin-left: 2px; color: var(--gold); }
+.metric span { display: block; margin-top: 10px; color: var(--muted); font-size: .95rem; line-height: 1.45; }
+.award { margin-top: 20px; display: flex; align-items: center; gap: 18px; flex-wrap: wrap; background: var(--navy); color: var(--navy-ink); border-radius: 12px; padding: 22px 26px; }
+.award .medal { width: 56px; height: 56px; border-radius: 50%; background: var(--gold-bright); color: #14202E; display: grid; place-items: center; flex: none; }
+.award .medal .icon { width: 28px; height: 28px; stroke-width: 2; }
+.award h3 { font-size: 1.25rem; font-weight: 800; }
+.award p { color: var(--navy-muted); }
+
+/* Highlights */
+.highlights { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 28px; }
+.highlights li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+.highlights .tick { width: 28px; height: 28px; border-radius: 50%; background: var(--navy); color: var(--gold-bright); display: grid; place-items: center; margin-top: 1px; }
+.highlights .tick .icon { width: 16px; height: 16px; stroke-width: 2.6; }
+.highlights strong { font-weight: 700; }
+
+/* Competencies */
+.comp { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+.comp li { background: var(--bg); border: 1px solid var(--rule); border-radius: 10px; padding: 18px 16px; display: grid; gap: 12px; align-content: start; }
+.comp .ic { width: 42px; height: 42px; border-radius: 50%; background: var(--navy); color: var(--gold-bright); display: grid; place-items: center; }
+.comp span { font-weight: 600; font-size: .97rem; line-height: 1.35; }
+
+/* Career journey */
+.journey { display: grid; gap: clamp(36px, 5vw, 56px); }
+.panel { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: clamp(20px, 3vw, 32px); }
+.panel h3 { font-size: 1.15rem; font-weight: 700; }
+.panel > p { color: var(--muted); margin-top: 4px; font-size: .97rem; }
+.tl { margin-top: 22px; }
+.tl-bar { display: flex; height: 52px; border-radius: 8px; overflow: hidden; gap: 3px; }
+.tl-bar div { display: flex; align-items: center; padding: 0 12px; font-weight: 700; font-size: .92rem; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: clip; min-width: 0; }
+.seg-wns { flex: 31 1 0; background: #6F86A6; }
+.seg-247 { flex: 103 1 0; background: #3E5F8A; }
+.seg-dn { flex: 41 1 0; background: #1F4572; }
+.seg-ex { flex: 57 1 0; background: var(--gold-bright); color: #14202E !important; }
+.tl-axis { position: relative; height: 26px; margin-top: 8px; color: var(--muted); font-size: .85rem; }
+.tl-axis span { position: absolute; top: 0; transform: translateX(-50%); }
+.tl-axis span:first-child { transform: none; }
+.tl-axis span:last-child { transform: translateX(-100%); }
+.tl-legend { margin-top: 14px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.tl-legend li { display: grid; grid-template-columns: 12px minmax(0, 1fr); gap: 10px; font-size: .93rem; }
+.tl-legend i { width: 12px; height: 12px; border-radius: 3px; margin-top: 6px; }
+.tl-legend b { display: block; font-weight: 700; }
+.tl-legend span { color: var(--muted); }
+
+.ladder { margin-top: 26px; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px; align-items: end; }
+.ladder li { display: grid; gap: 8px; align-content: end; }
+.ladder .yr { font-weight: 800; font-size: .95rem; }
+.ladder .bar { height: calc(28px + var(--i) * 22px); border-radius: 6px 6px 0 0; background: linear-gradient(180deg, var(--navy-2), var(--navy)); border-top: 4px solid var(--gold-bright); }
+.ladder li:last-child .bar { background: linear-gradient(180deg, #F0C76B, var(--gold-bright)); border-top-color: var(--navy); }
+.ladder .txt { display: block; min-height: 5em; }
+.ladder .rl { font-weight: 600; font-size: .9rem; line-height: 1.3; }
+.ladder .co { font-size: .83rem; color: var(--muted); }
+
+/* Experience */
+.company { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: clamp(20px, 4vw, 48px); padding: clamp(28px, 4vw, 40px) 0; border-top: 1px solid var(--rule); }
+.company:first-child { border-top: 0; padding-top: 0; }
+.co-head { position: sticky; top: 92px; align-self: start; display: grid; gap: 6px; }
+.co-mark { width: 52px; height: 52px; border-radius: 12px; background: var(--navy); color: var(--gold-bright); display: grid; place-items: center; font-weight: 800; font-size: 1.05rem; margin-bottom: 6px; }
+.co-head h3 { font-size: 1.45rem; font-weight: 800; letter-spacing: -.01em; }
+.co-head p { color: var(--muted); font-size: .95rem; display: inline-flex; align-items: center; gap: 6px; }
+.co-head p .icon { width: 16px; height: 16px; }
+.roles { display: grid; gap: 18px; }
+.role { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: clamp(18px, 2.6vw, 26px); }
+.role.current { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold) inset; }
+.role-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 16px; }
+.role h4 { font-size: 1.2rem; font-weight: 700; }
+.role .dates { font-size: .92rem; font-weight: 600; color: var(--muted); white-space: nowrap; }
+.role-intro { margin-top: 10px; color: var(--muted); max-width: 46em; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.chips li { font-size: .85rem; font-weight: 700; padding: 5px 11px; border-radius: 99px; background: var(--gold-soft); color: var(--ink); }
+.bul { margin-top: 14px; display: grid; gap: 10px; }
+.bul li { position: relative; padding-left: 22px; }
+.bul li::before { content: ""; position: absolute; left: 2px; top: .58em; width: 8px; height: 8px; border-radius: 50%; border: 2px solid var(--gold); }
+.sub { margin-top: 20px; padding-top: 16px; border-top: 1px dashed var(--rule); }
+.sub h5 { margin: 0; font-size: 1rem; font-weight: 700; }
+
+/* Projects */
+.projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.project { background: var(--bg); border: 1px solid var(--rule); border-radius: 12px; padding: 24px; display: grid; gap: 12px; align-content: start; }
+.project.wide { grid-column: 1 / -1; }
+.p-top { display: flex; gap: 14px; align-items: center; }
+.p-top .ic { width: 46px; height: 46px; border-radius: 12px; background: var(--navy); color: var(--gold-bright); display: grid; place-items: center; flex: none; }
+.project h3 { font-size: 1.2rem; font-weight: 700; }
+.project .what { font-size: .93rem; color: var(--muted); }
+.project p.desc { color: var(--ink); }
+.outcome { display: flex; gap: 10px; align-items: flex-start; background: var(--surface); border: 1px solid var(--rule); border-left: 4px solid var(--gold); border-radius: 8px; padding: 10px 14px; font-weight: 600; font-size: .96rem; }
+.outcome .icon { width: 18px; height: 18px; color: var(--gold); margin-top: 3px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tags li { font-size: .82rem; font-weight: 600; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--rule); color: var(--muted); background: var(--surface); }
+
+/* Skills */
+.skills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.skillset { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 22px; }
+.skillset h3 { font-size: 1.05rem; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+.skillset h3 .icon { color: var(--gold); }
+.skillset .tags { margin-top: 14px; }
+.skillset .tags li { font-size: .9rem; color: var(--ink); background: var(--bg); }
+.creds { margin-top: 18px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.cred { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 20px; display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 14px; align-items: start; }
+.cred .ic { width: 40px; height: 40px; border-radius: 10px; background: var(--tint); color: var(--ink); display: grid; place-items: center; }
+.cred span { display: block; color: var(--muted); font-size: .88rem; }
+.cred b { display: block; font-weight: 700; line-height: 1.35; }
+.cred small { display: block; color: var(--muted); font-size: .9rem; margin-top: 2px; }
+
+/* Contact */
+.contact { background: var(--navy); color: var(--navy-ink); padding: clamp(56px, 8vw, 96px) 0; }
+.contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: start; }
+.contact h2 { font-size: clamp(2.1rem, 4.6vw, 3.2rem); font-weight: 800; letter-spacing: -.02em; line-height: 1.08; }
+.contact .lede { margin-top: 16px; color: var(--navy-muted); font-size: 1.08rem; max-width: 32em; }
+.open-to { margin-top: 26px; }
+.open-to h3 { font-size: 1rem; font-weight: 700; color: var(--gold-bright); }
+.open-to ul { margin-top: 12px; display: grid; gap: 10px; }
+.open-to li { display: flex; gap: 10px; align-items: flex-start; }
+.open-to li .icon { width: 18px; height: 18px; color: var(--gold-bright); margin-top: 4px; stroke-width: 2.4; }
+.channels { display: grid; gap: 14px; }
+.channel { background: rgba(255,255,255,.04); border: 1px solid var(--navy-rule); border-radius: 12px; padding: 20px 22px; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 16px; }
+.channel .ic { width: 44px; height: 44px; border-radius: 50%; background: var(--gold-bright); color: #14202E; display: grid; place-items: center; }
+.channel .label { color: var(--navy-muted); font-size: .9rem; }
+.channel .value { display: block; font-weight: 700; font-size: clamp(1.05rem, 2.4vw, 1.3rem); overflow-wrap: anywhere; user-select: all; }
+.channel .row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.channel .btn { padding: 9px 16px; font-size: .95rem; }
+.status { min-height: 1.3em; margin-top: 8px; color: var(--navy-muted); font-size: .9rem; }
+
+footer { background: var(--navy); color: var(--navy-muted); border-top: 1px solid var(--navy-rule); }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-top: 20px; padding-bottom: 26px; font-size: .92rem; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1000px) {
+  .values { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .comp { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ladder { grid-template-columns: 1fr; gap: 8px; }
+  .ladder li { grid-template-columns: 52px minmax(0, 1fr); grid-template-areas: "yr bar" "yr txt"; gap: 4px 12px; align-items: center; }
+  .ladder .yr { grid-area: yr; align-self: start; padding-top: 2px; }
+  .ladder .bar { grid-area: bar; height: 10px; width: calc(22% + var(--i) * 13%); border-radius: 0 5px 5px 0; border-top: 0; border-right: 4px solid var(--gold-bright); background: var(--navy); }
+  .ladder li:last-child .bar { background: var(--gold-bright); border-right-color: var(--navy); }
+  .ladder .txt { grid-area: txt; }
+  .ladder .rl { min-height: 0; }
+  .ladder .txt { min-height: 0; }
+}
+@media (max-width: 860px) {
+  .links { display: none; }
+  .nav-cta { margin-left: auto; }
+  .hero-grid, .about, .contact-grid { grid-template-columns: 1fr; }
+  .company { grid-template-columns: 1fr; gap: 18px; }
+  .co-head { position: static; grid-template-columns: 52px minmax(0, 1fr); column-gap: 14px; align-items: center; }
+  .co-mark { grid-row: span 3; margin-bottom: 0; }
+  .projects, .skills, .highlights, .comp-groups, .fit-grid { grid-template-columns: 1fr; }
+  .tl-legend { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .values { grid-template-columns: 1fr; }
+  .comp { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .metrics { gap: 10px; }
+  .metric { padding: 18px 14px 16px 18px; }
+  .creds { grid-template-columns: 1fr; }
+  .glance dl div { grid-template-columns: 96px minmax(0, 1fr); }
+  .tl-bar div { padding: 0 6px; font-size: .78rem; }
+  .tl-axis .hide-sm { display: none; }
+  .avatar { width: 96px; height: 96px; }
+  .facts-mini { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 360px) {
+  .metrics, .comp { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5 2.8 19.5h18.4Z"/><path d="M12 10v4.5"/><path d="M12 17.2v.1"/></symbol>
+    <symbol id="i-flow" viewBox="0 0 24 24"><rect x="3" y="4" width="6" height="5" rx="1"/><rect x="15" y="15" width="6" height="5" rx="1"/><path d="M9 6.5h4a3 3 0 0 1 3 3V15"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><path d="M12 17v.1"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></symbol>
+    <symbol id="i-sites" viewBox="0 0 24 24"><rect x="3" y="10" width="7" height="10"/><rect x="14" y="4" width="7" height="16"/><path d="M6 13h1M6 16h1M17 7.5h1M17 10.5h1M17 13.5h1M17 16.5h1"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 7.8 8 9 4.6-1.2 8-4.5 8-9V6Z"/><path d="M9.5 12.2l2 2 3.6-4"/></symbol>
+    <symbol id="i-net" viewBox="0 0 24 24"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="17.5" r="2.5"/><path d="M7.4 9.2 10.7 15.3M16.6 9.2 13.3 15.3M8.5 7h7"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v3.5M12 17.5V21M3 12h3.5M17.5 12H21"/><path d="M12 8.2 13.3 10.7 15.8 12l-2.5 1.3L12 15.8l-1.3-2.5L8.2 12l2.5-1.3Z"/></symbol>
+    <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3.5 19c.6-3 2.8-5 5.5-5s4.9 2 5.5 5"/><circle cx="17" cy="9" r="2.3"/><path d="M15.6 14.2c2.3.2 4 2 4.5 4.8"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 7 8.5-7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1Z"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.6 13.8 7 21l5-2.6 5 2.6-1.6-7.2"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-lang" viewBox="0 0 24 24"><path d="M4 5h9M8.5 3v2M6 5c.6 3 2.6 5.5 5 7M11 5c-.5 3-3 6-6.5 7.5"/><path d="M13 21l4-9 4 9M14.4 18h5.2"/></symbol>
+    <symbol id="i-dash" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11"/><path d="M11 16.5l2.5-3 2 2 3-4"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-13"/><path d="M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8Z"/><circle cx="7.5" cy="8.5" r="1.5"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M7 14h2M11 14h2M15 14h2M7 17h2M11 17h2"/></symbol>
+    <symbol id="i-slides" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M12 16v4M8 20h8"/><path d="M7.5 12.5V10M11 12.5V7.5M14.5 12.5V9"/></symbol>
+    <symbol id="i-grad" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5Z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/></symbol>
+    <symbol id="i-cert" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M7 8.5h10M7 11.5h6"/><circle cx="17" cy="16" r="2.5"/><path d="M15.8 18.2 15 21l2-1 2 1-.8-2.8"/></symbol>
+    <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12.5h18"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+    <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18V6M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="2"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 11l1.8-4.5A2 2 0 0 1 8.7 5h6.6a2 2 0 0 1 1.9 1.5L19 11"/><rect x="3" y="11" width="18" height="6" rx="2"/><path d="M6 17v2M18 17v2M7 14h.01M17 14h.01"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></symbol>
+    <symbol id="i-plane" viewBox="0 0 24 24"><path d="M10.5 13.5 3 11l1.5-1.5 8 1 4-4.5c1-1 2.6-1.3 3.2-.7.6.6.3 2.2-.7 3.2l-4.5 4 1 8L14 22l-2.5-7.5L8 17.5V20l-1.5 1.5-1-3.5-3.5-1L3.5 15.5H6Z"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="topnav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top"><img class="brand-badge" src="data:image/webp;base64,UklGRpoqAABXRUJQVlA4II4qAAAQ4QCdASpoAWgBPmEuk0akIqGmpZTqgNAMCWVuzo2199HGCNWrecMediiP3z9PTpm0Ad7H00+Yl0QvOD5oXp4/vW/P+hX00eP27u9C7TNqwgnMO02zS5EZDz2qwp59WMxk9EeSxnyevnFcLDAZwpKTiveekkmKK6N0479b295hzVLKklMmH1rUJL6YKAeO9ISxyhyDTmvcJL//PzuwjKXXboEHb583DpMue/JJjqKvS23gvgtbL8jdzeHzLdXY6DjGG9qHRdB5yyLuMoJ4WIfVY0j5DxUj/xsuIiuwGIcBYfLncwxak0M0urUYQioPxgtrLHVu9po5eqN6NpVjeUSodX8f3UqTXhWBgCM/ZJBkKtoSS1w1p2E1EQkpa0Fp3BSymeIZJaaIYmzW5yQzfGbCO750jlzcKxAdE1MpDBRPe64ModSQC34K7ypyn5ITWrxxj8EYI10fog83CNeWE2OMmFvMkfaBu+QElBgFx2WT5g5CWt3nYu8UEI8qys/03ECODXPvP5hHcSNcbaUdJ8Ky9wJSWUVYRBY0eLJKZ7ktGq6eWaYlxyu6MtN25qcvsth2CPsDbfIhPrfsbZBa4evd1UGqnJknqrQIZ5QPXoBGI5hSNV+puXz5B4n6naUDFt8Mv5kMZLWGnmHfS89XGvPCzjjXyznWLzqvUd7Eoh8qe2YsoeQIbfjuzds+/7PC9WHBHISV966RASGIihxMaPcXNtQgpzZSt81s0PBmU4X6hAZIqbJCr1wvoUzuo2aKb6XTmjHeS0jbXpyUY9HuOeH7PLcopuNeEH8ekU0wEDkMMydsFWOCOfHGWTWeN/7dedw7lQObtRalHwUrG/eQwnnow5AgK6LT6SgoFlvVjXkqft94wCR37wnBOllvvh5ACoPpAEosSgsnV2vea2n4FjG72m5PxqBKUFSAbt9XrAUSd1fRHt4n8DhRomXryiaCSVJJqeC7belXNMpJyNk/oeP1GM+6qlHFzuZB3PQGoUokIo5V2MN9QaGBfyPwHgFs+ovWHkVK1GlLETA1IJlirumKkEn1+F3G/acCJBSleaG7OjLVdNgO5epLQF1Lq1+MH4gIxhimvD1uZ3dEaJxitFHF1PftQTaemwayUVy4sf9Q/Mf7vLDhARHq3T7uaH36G32y0iK0bwg9xaPST17TbFGxydYZaaIB+h0KTeozgGIvqk5nFXQlP0dO0f8LfU1h4mo1V/AEbv+szjheLck51iWY7+QV2jSccvCm8/XLDbNt61TQbNDAFSa7myp086rT35snflZnT++b4wCafklTiJvj85PWVo1ixyEaV8G3QNlEowN/WkxHFxg7tP5Kiu+e+zMMhG/DQxyi+Mcj9AcgKtRXruJB/7+W74ziF7ImrnAmmU8An7U057j6t16qo//6rUpaMXtQqGvuinsnh/ztbbctxy1PlDAMS2iBdHbot9YUSzChnjNt9e5d5GVpW1BiIyeV2oDOEreFD6+RnE5QY12roC8ZZj43voNdgnCUJQbcz09DfePcApaNaG9zXWAMH/MZt4Z6UQFUJvwF6nXU6tAKevxnS9AqzPKr1bqREH7tAtzEylkTa62itbOf08G/uJPDYbRN9KIXOurTCDD1/uNPWAD0RVHQLi2BrvzwEbg+rNWCPsYLcfufEiNX+WBcmStAx+y7Le+dSaYeHZu/v1cIKeNxHrlHrWHP+XDGSuvb5Vo0XZiBi0+LhRL0kYS1RjadnqIIQB/8wdTxz0PFX9WhLj2Gt9H4zZbJm0wwOxmDx2mzJjD457TEtE84FZkDeiRPSWMpHOYO0f4M0jBS8tOiRqkdIMR+EQG861IUHKvm83kS53r43EiWVgs+vmpB5rt3eBrKETMuK3ORZTm/ZqWZKL6EbtY3KW4mkpEXzYO3SpVmKXmp5GW/ILjita7cIfjdD+pQBew6w8qYv9Y86OaxDcucd/Hkt1KIudNEZtcC17yHrEebyCckjcGDkKlYj/kPn2ZopFlIEUXkNs7DjyV3qq2VpeWliF4yqdybn/+El2YPlQCHlvMl2Arx1Xgv4JG42mISezzW0HnG3cYDwfM5iDUGtunxLrP7cCmpqRYyfAFoWt0cI2tK/amv0lpLXTjsu09aDj5T1NTgfu8XGeTUw+iGHmvm5WEZ1dZNRqx29/Rtzf0ZYc9ORz8KedmuMdr3iJD119qddsccmKu92nMoj+6n5RYbhcT5CKkUNZTHZR/8nnTAqSmZfV3u2i5VIcp9eE3pPnGqy0o8pzdrgLdirJKWm6WPv7FyMjUyJqI2pZit87rwnGftDm0ic1kgStE0AQ7b0yzjuEDEll1URTr3c1WWGrIK3NmGj8NksZNqJFOOTmNuVOoOoOd3isuanWPCg7UWyRaE8UNM24k1uwOJhGjbQUTWh2dL3JV8IdCjqIAA/vEf4Uz/BCTF2uCiBOuTTOCSzxiCFQrXita0hwyF/WcY53JAl/B8OJTJrCu6BYsA/oi65i2vlJOuVPYGiZU7NB5/kzY8CTd/cqtH9SLp0HYqi8qRQe4De0wDgFR+f5T+ON8aJuucqz58xJDFDEXqPAx79a7WoQO7FUOgL0PQcdyq+osAPFKYCCV+P7sxIaJjJHNHJd2Q9SU0j2o12W0tLum8Duzi+GMQVmELy469LA/3BS6jngAIVVwdEt0u1NOKIv+NQw7ee6NGD5tXDLJQ9XovwLSqgi/vLB+XkPaPKw7Iy9rJugy6dMqh8RWvFq+q7WOjs4dVsV8B0cdQA6vBo1aVcDNb5uiFX7vR/ZbazV8w820wvcgZJoc3NEsbzmBeIUecVHMnIbaBwwFaB8y2swS9Nun1L3EQ+kYj/z0AXKIWT8KfJS4h4dg6x/WZ1mM7b2riKcBU8F6ZZUG4U/MjYwyBIQ6sYmzUB3nHuj1vOrldJU3mBIO5pov1BMT1zQKYKhYVszYHa9dxb8wm2M+8FtKkm0iu1osF4R/PGl8TdofywjrCuvKgGvnf6X2g0W62C2lHw0aGdMaFDsJIq+5dMOyWy3Zbp5hNQgMSZAXgHAXjypYK/eqAsguZFFAa+uRV+xd++23GX8HHnz1XKJgYXf2kaX18fNRzfTHmaD7nH5p0Aa3k6rpBhoYcrLDuUhBWhKlAxiT1tUdFVSIfeRpSuqhIBhnZfxfNGvNRr/KLkt4+OHVGx9YlvevcWioxeRkj30dIMlC2XuIUcZ4uvGnaKYa7I6WuHR7AeIjLYdRY8132BC9edai7MDHmKasfgkEjzlgAiqg3MhVmmTtB0A5dIbSJ7iZ8hah8ew83KsbE/wUHK787FrGRF8NM/2egllKhJAB9znFb3fGudeN4f29IuqWxzpunE8+XDwA6EQLV4eOBReLWNG+z2+v3e5DQSN9O0DYE6cjAhszTVTGhREEcbHL1TPINWjBJn+YpLB3Z2CjRy0OBdRBHnHLExsmtYG/XLZSZ7BeP1iRyb7ETHocVRFZoNQsBw6Gp9l4oaqlFrwUM2qDmL7XynoeDIo0i2eALwd0Nku3aSlM9Ie/5vuPrM00OLCyqNCO60NZVoP9m5ErMmrY8CpvIo3ZFapvAcBBQ1Gcb7f82BnEowIcI/XiAOwANuE2mU1fstGqTDoGsBPJP+e/f3Ub5DnwBu3/u0LzJ0kj8Itt8ahRcdhMoWTVFmHD455cmKO0ytY9zf/+kinvVpIIzFim25mg/162bOFm6KQ23JsLYPQu1suICJvW321EbK2efxA0zwDTlOAXqDeUFUTWG0XYMSSoJGm3xze1ro5uhUFdox67F8k7FFWW52vX5W8URqpITj1EBngrA/RjPd7E6OoEulBmx2aLLvDeNzeQXwTBUI70gx2sq5iILrnYsaEpx38XT5B9G+8fokRcH534Ky/Aw+RJ0wBHqI8rLRLS6da/QEP4t6YC+OE8I9A21JPDLOMQa3QF7r8EnMmbRScVxBX19sa5+6NISVFE3sFdurz1BVS4IszOhI8S/MKXV6+3DcUkXdm4Cr0pEGdB/sEm/IoXtk9gv6tNGSqWyKHFzcnqAFxXN1Q+KXL3aEloityUm6+Fx5Nb+lmU1RA0E8Zu6ZkzAisv5TFW3BEfkPwTU2JkHNrfS9WcVg8AZWri3Qj5sVsUdgpxWKOTHcWUL/zTEHJuFzMlsalAbH3eJhcfIEjtvtwepeK4Mcsttk/ehejXXpAtno+6BrY/d9H8jNEbS4Zc9T6e9Wma/2yVHSiVe02mgt7iR+V+r8PxWnIltXDMNP/F1c1xd3lH1merqvsS+GgNnn6UvXUjbqF77tTt6bhfqBRgbUNRazB91QXaopnml9ZYblbX/E6Ic9r8zeO/aUQklUlK3C9uJrmeBoaOWbR9BFW1hULDD4jDad+a5bzx2muj9UdPRuAFiFQXWXSVerFIGGVJm47q+VNu60Nc4jkaT5IKVyQH/JZrDcKILBCgWbM8sP+pThivKdpboVFKFrg410rv/hQq9mf1glSGPPtdOicP1n8fU4pBM6PFzqbia+4604ijm2XSn020zMlZdrvcEaD48GEuGwNimTy0F4zaEBUw09CkH4yvBlUfsBLOSWOhxq3jcTJmX2XuhMxH+t4qGRuvzWkUMn3IIbFN6zPGjsIZReghZAA08SBjKW4wqkimhv4XdZ48SlHkeNjgEJQQWYM8w1I6zej+G/77CLX1bc5N7iLOQNfhYuOtZznFb0HPyb6U7i39uNXejFA0S/WT5xNgpOsC6owcpGeSNgxppxLnLaNRO0tO9Ox0NCxC1K7W7a7Va/L7zushn5aySmIniCT8Cuc8KL4Q3n3LTaPtr4Dy+NjOgLu+ZAdAxvJCtuzDTElO+K1jItCzashX65JfuLfd17g/72ShyqFQMGVepmvHu8pvwAJYxZkgAIvbA1ARLLYWaLal5uhO24kgO2zL0kJEvguG4gEHbvYOL2q5bxJBEEi6zkjHVSYagt4PYwWb8FoAY4Mvdyk+qU5l4cva0TwM/cAsDcdeuUJGSVyWvLJH517tCbwO46s+eQVpyWF/8Ae7eGu1h053TT+3UHUjTZkZMnp7qSc8M6nr+8FuDeO7lrL2/DBJLXgnKveILRydcw1e9QmcelHOo4oogUiqFoIrzoB4v/hP9QkeiEH4D0kZLoXtaw6Kt621elftQI0xXybN8dqBCdHHcZb+wYTMxUfOmgMRN9lap+zNt4OtAuR/gRjaTfCZE08NZACxY1F7PpXpFJJDXM322PmRp8cF748VoZBW9Oj0NOrS2eMFwDvHVu0PhMHXkF5ib75jAN2uZlq1jaaHSLM8HLAcVJEh+7qG6IUDfD63NAvRSxtjKzXqeVANBAmZ18rTOcMurMLLSR8JgZcn8P2xuqphEnEJiiw4VMpJI7fn+ThUHslhpXWDgIs24yYfrWWDyG4DuusMNJ4DgoHlgTJXsEZhc6rUvcMbZi4BTjHaCGaOSYBNFe+MVl93IORx3bK0+pveScV5K0QbsPnVyLY8xAB/+eC5pym+Wcb26zfu1w6JIqblqzy7SWYFM9Max7MIpGmyJj0pTUq6Sj3EiUN2XjJ8yAzInHcLxiRDNA+PPKsz/wfQgL2cEbPQXd2sPdcgRFYnTOqgi5t2r4HcGLWwV/vnVVgJY3+/43DnmZJGNJWLo18bYY4SOBxWF31wNI+UHkkLdpfRrpajP/0pO6BSB5ixMlvEDzXjbwXT4fxJbdzCEy1LiWICC/KmNpa3lTEU5utMxcDeNHy3p9lggKUwhogmfbZ/nhlz4HY1R8bauZKioRfmxEGOMm7LcYDLF9ZHMggl8pDpuXQmAxRBUvn7f1PGReSGGekWbEACnNwELlpTg1U4n+AUUV5XKPfJEKNFutks26N8IpTYdNBLYfHkyW5d9wBw5mNjubxjQAIU/nSVlg7UDteO18oA17O4n/zHdYoUxfzhS1Z13S+Ifw+0v93i/K0RHr8tVLilCIG7ASr42h3dBhWagMx0yhjkto+yxJX0JGQjZ0jVArpBqpCf0u+px1bb+Oy3vdIoijmu1ui6SMEM0iBD7iI/Z0/FuyfZ2Jes1BPaO2gAA0+LvYj0Y9aAtwQgy04JNtIoPqmXlGIFjgclm83A2P4nDYkVf6hizqWZhoPLJN1j8weScRjstKzFMW/0zXSYjXIpRM7N/gPf/94aNai2jnA2Ohlp7PAPcERVio/t5WD9MNrtb0TzoCKvOls+S0A2El8EX+Q78G3RDIkZdrbYCCkwmESQoAndGuCnPDK9rVkbUuMPLOdS6qlJmc/j8IPIn2/eNomYfhOHtHHO7R3/yoJQutVXzU0uZmEe5Xbog9SZpaVVa4tAC651Bb18+VdMG2sxurvTk2GagZqbeFVCpONHjDa/XysELHp3FGpYI6pGjUqFBxEnwcVZcZeZ6TjmrGx83UnlZ+Iq1AGkICt5Zxrw8SRxdtu4d5c8vlfbEicvpfrS85Eu8oeeJnyxYLV+8drU2CVUlmNM2no6arkb28pxvFrIDxWoaTcvdrq3ckTmQaFWLBSpiOF+ZEPMrKYbFSrXDQcd2CMAuglniVbSKCBPi4Izq36k4JSsQPRAi5pMNRikq7MEbRFJtSLSxJ8Go6WMg1V1Mr3CyZ74wlUPSf8iALBdy/ZkVgE665+/FH89V6QGu/Rz/uO8PoVj/560s76lrvKPlu9XKyzmeaTpBA7Ld8k0rfwyawVxwMftINOpqEquolxvvetcGlNl12tyN2bufW61puz9/PCDce0vP35aXkpqp1XrrCCtLFOtYMJCf6krsBnzuk4V0/6/5xCkVyOVD4CnG9TRSyW25ThHaPFDl2T7eLSuLnjMYSyQslQY5vksDF5j046ECyKU/nr8jT0Xiew2Ojy32qW9bt9290JN1uPz8xIGuGfLIt3WAaL/ACm+JS4hNNe+Y927uQ+EjgYIe61t2OxA8cwNVgxhHQlfoWzE3z/cMKcWJ9eV08AlR+LD+BZLfyfvAxhguSirfEED089TPYaXY44fSQdLhxz28LWAAiTMJM0yz7jy/XD0pEy0xVhFpqckCJaeTreIxLP1kg4/uD4lOXxLUHK2mn6M6u0t1Ro5m3xH1tSS9+rNpRm16K0z71a1knfbqir/qsTzY2q8OIcEfhEQJ5V9lyneLbGt8SDWHmnXOSmPThyM72E/ZTMCcR/3sNVtsqJV+3niRvZlEnvRd6gc3hJOxnDhuPt3O+3IviO8IbQuAFcsv8Pl6719PGFuaN05RQHJIzA6G+WJu/rUYye4u/+bKSDa8JgsO7zh3H8aCGxvRiTCmr4AVD+lx0sg7O5vnb2a2EPzGSqjNyuczsldokxsfcx/crPqnHCxcYpzyW6McpQxdXed2Om9NhP/IiBYrNBidLOmTBsbHqpproeGkiCxi7u725QQ0thCXoERfFK85ZwlKI2H21Bsktc9mXPa3Bu92oZ3DMWVt/6achDHda6K1H98wHC3mhCKzd8ILih3cl/QLINtgaZU6fl2t98VWtugq0C6DhyLg/Y1yxvpyYefaGoCsG38Ut4b5CDaKr569lh/Rt9lZYIkwwiHWIKS2xd2t0bgySdUi1cseuO1ecATGBwrxc9StbMSqR6VlJx6CCy8u6D0Vrq8vAfx9T+v0aTPHROonXbpUeeqQLyewQvq5o1OLnW1UOqjYdM4WusRyQVzE4QOT/XWs6LcCjytD3Dh6s4B6yZsd8MrYrjihobbUUQJtBXJYa7PxqeVweigbEovqgQFNAZwHgsRuCDLyzMiJvK9+1Nv2Vl0nWIYeXyAd//3aEPibxpldBRhdOVpzjNyVn2LoKgReT2BAKfFEY8Mtnx4Yn67/z1kKtD+heBB6UocZSHcBkasZmfRxGpBDdAaE5jVuwScDH/veb0NZQGooYFCr2wTb1XC5pv2rsgI62aoP83Zfxc2H8JcHV3nkFzICf1NhY38Cp8MFTW+MZOEKHZ7qT5aKX/xzWnCRd8ULzo46BqmwAEhIv2QgWhgMY3yaTQWk5PXoGJ28J67n5yls/3I2TCSX90syx6XLzOjnEpBruxeRy1p5jlgPZbUzE/sYlIzex1PnsXI8ISm442HhkacaKdafBqz+JPZ7O7TYbds6e9Nb6kcyY+sbnFbYyu/K0wNcqADdPcLara3sVaZxYcSxcsqDRBBM4XDeJIfFfXLGMjqcQUaiFcA47Htrzs/IVzIvOlx5RYjj5cQWlYprOENbdOimWi0/QI1NRwaEK394SiBkrRBHV4e0XBJJ5ft9lbUGizEx3c0pT2H/rPQCeSfAImAv3KBaukle4kjHrzqWLHWgm3Z7FRQcenk7sNYUwVD71KnVbUrlsALlW2cZSWEuK1KoN6plYNvpkYmvUjRCNI5Dfc1r6dl+YgGXYZVIRrQs0XFuXxvt3RorGg7+FjH+SnhG8U/r80Rw25qaRsaL91GClLgtnUNs0RdyJTlqeG0Kjm57ENoOV14YDv+EjSqfSBJsNL4DlgSZdzYE4a+n5xfnRDwEcjtvq7xkUpBRHvd9M3mZbh2bz7zZvstl8U3UtqtoMMTP8TEmtVJ8yGINAkS/x4Uc6eQMOM/1NxMGESPPco2GzzQ4OVFodQzY2Z+6TycaFdB/qzNriR9RWHpTCT0rVAViQQezdFr1fthyexCpC2Z2p/Oqqf0WHFpPfgg2R7bTXgKwrLGjRV+uoY/Yf0h3Lotly6gStF/DI5oFFRz8YZ7Uz8rVKpyCagg7PKmMXrRP3BnGrGjdGk5yDXIKhacqwJOr9HF8m/VMmExctPAADZtaKr3tp5SwIfXvCz78ccXO2thmZEa1XuWKvX+5sufZOx8IevY0anTTPzyRymnvxqdakaECcSh8m6Y5TLQJxW7Y3Y9IDX3P6nrGau+MmEdnRtTw3BD/S8DZHV+rGl6nBlnQ3xdsCEZzYDVhdiW/I+TpxktWeXPE9wWBewhAEM6Vt5gO2URQB7bIwIEL+1E0S5wLtuOZlj0B9oQ9WehqZX4Z828WqWqeHgmfEK6UsnARhpM/tQ+AFGPAStYQajLdupLN54t6bvw74jEY+n7VIKNr4npVVYZ+02rlwMhC1Z3FWvcbIlN2TXsY716XWBxJ7p3P/nvRMNHoSF6pjBZO1TIhMnzQ7BHf9gaK4qLr2IIxmpgTglsN2frJFiIklTwzuAYWTra809GA9T9TX08WI7G4cnZE4UT1C3YZSs+blaD8XCAsx0JLrFyXnaHvfdefiZxiKnGipjZPFfwtx4cGk8KYuz60L9J1YJ/bCA0nHLN6LCQVo+ISYl+La/nWBYUhSJdcCgLcGkqY8LATBNwPmGTzVNWSzBaQz9gKxna7O/5CgBh6NX/YsAppCnoTlkXIuEENTJFMsbW8x8bwWVNZ0XRTFMJ0zGPBApwbffb5ylYq1fHHy6e22T6p+aC+ER6Iu7dnU+aKNKcV8Vm/aYUgo/FJjD1CaNKyvkQ6E3N+8BM3LTs6T0CnJ7t6YcdTfFVo/qd6OgB/rRuNOgD8QlYse5Dd312ZCPMsc2w2QLZ5CLRlSWtqtsjxJx13iOlAYw/iLygvvoWQfvjjXI6uIUhKbd4II4xoZE4hWPYqA+EXcuzax9eKzyzV8zV5AfSdbYoKClFdXJurQkQMcngGN1icv84QI6C41O44aof3ESqWOWPi3bU6sDuieK1fVLKUF5k+R3yyK1G/IvFuXsCyYw9d1Qw7IjS2h4/HFRyKO+yItrkwchPFBJ2tJHziNrGh5hXK96l144VDdmH5UeEe030jRBYqMl8NO9nH2nK01zg0uhedgAbZg+sXdtyDZcQCIc4oLgSfq8LdpSr/G6nZ9Cv0Ig8IHIIzP53CT0v2S6PkRMvZOcnFPrLHXgadB4psl8od+p9ZWphiVAliFDakdgZxeSvarQRuXFBer/PlNfFoe49qq3W9C/aGmzHrtYntFR4gufnihOn2yXPOSyBz4Ne28AtI6l8ubJ+qB40K6FVUK3K2cGgxp4MBcmOStmF4CPb6UM5E6CAG3dPGdpDOU1nj4Y+QMZYoALBuxnwnv46668j/PDkIVPmD0IzJmirfTXZnydrOGJcwewn6FQjg2lVUVkcqcIt96v76QJWIGnoc6qcpHE0B5H693NtXaJPzYi1s50poj4YjuThNT+motOzzwnisCaZJvFqFC+BHIMrBFhhu1cVl8Hg2G0o7bNRIf/F2r5DJXAIkREB7vpgDO7hOaaWluPiafh7f/7BqHB39w9YZaKQWbskFDFlOeIcff4FgXNHVoAHJvCiOrEC5nUgll9AlFjjrGZGl9Se+a7QfNRbn3ZPHfu/Cd6zYAySxTXg37eIF2jWrtJwap4hNxrkuhls5gfDOOdfzAs3QTyMyZ8fYiW1T96Awd9tsRV0F3eJ/xa/CypOflSEthzj7pxz/M74c+CbwcKfmyho9sa/qT1VgeW29aEdkb5MIuJIZrfXTaOfMnR7xnU97amjitWrcULMOZHilHfn/fPM/ZYayK/7aakUS6TXRSThIE+GUPw1qcPfpaV+gopcklTxvz+O5i32flNmJZ6DzeJTVRjzn76K9chHJgqgjpASSVXArAUebpkRNqS6i6mnzfvuRGVpJ2FQcdgBRfhorb94YbN5Pq4+pCOOsP4PduWjjozATN2deORtnQGFRyTNy3TLcAPoNF1dCTb4yfbGwVspPu+MvJvGNN6x1VEqgzSvVcRkbzLeC+3PDxhWWnyP1ffhJivTF8MOLmde6TojWhCnLBPxbSbKMBm125xJHOnUd+x48pwS1U9hemzvGqTPllFMucW26P/AFIHRtmFUW3/5pBdgmEm1giyS6Zalbjml5brh6wV/g9SgB/uouRO9sq0LAtE68FT37DhQGKVlbaMvV8Dm1c/q89piAKhwztMO0JKZ/ndvUlR/vclrXqsV1+dW/6xLZbYGjjJVQ+zVROF+zQI7eyjZAkBddBXC1DZsFEIXE+keond36EQQqkNOh7h+cmrJd16ErOfwHQ4ChSBlj3TPm/R1FGe+/xpZ4ktz0tMejg/YJxWgCLVb96qORoln6X1Uo0icNPQUpE1Lvhhw/oVEWuNlKUH5jl1ojVIoxyoPd+XMFXukTSVQo5WExaV4ODBXZpEw6bznRYtYrXcMmaLSsYgmOvVaZdMMFIRNlvf4c+QKmssIeQ0puMTM4P5acHhJjUhKDkVETP4wmpa2Q2R1iXPr4jFnkTAvXW8Cvcog78JSFJCxRJuS+27+eGxAcxqPQVT3JGjApRw5OSGJ9fiS69H/s7eMoIbDwxeynIJFrunCW6TiIcn03JezsAxYFkRjG8qnkizukJl2lulJTQWLY34mE0pIbtw0/cFhxNLBgvSVjFeFVJnRFsCAYNm5rMlHCaURsxrEfVtvwvsSLzH1SKO3sjdBZ/YUXsMw2KOz1cII2/0YHjTZK8Kt4S5Mp0mepHuR7SQcQo10edKPQuvh42xuvFMF9kN5d86an+bSP0JRAAqzKkp0a3x62YHbhH+murSp/2iR72kqyHy61tJF/OV3a9g2afFKq8DtGlZC+DMwWz03BbLY5aZ11chHE2ZgihvDI3WFe3fi29gttJcigNAnpGoK23BnBPpK5WepvpuhLNsbXmoNub5h6Qxje3qxRH45Rbl9ndWzGVzPEGxeBAXoXQ4kADsP0BeFYQLZT4+KcqVIGZ7QFjrHV1c89PQICN4EtjsfwurqZjVOwuryVSpQToMM0RzSOFOsB+jx635SdmTMv9NS83fHJnCHZSFtvqGJ7OapTU3jWy+Wgbns3CGUr104sEZvXYY7lSXifCZZkItT3Kjlla8XvjKZOC0GMdId9yXi2lWIgkSYmV/OZvcT3ZaOYFtLKtDocV9eiQV7icFvZEc1u0LuWTFSJ/D+81Dxkho6fZfcDZndF5Mz5CBy09nyGgPAeRFtGg+txkoC6HxhC5Mv7mjEzYA2dZgqKT1Z0uwcuwigAhuWcXh838aYZHpjHLkxit7Nay67BupLAwZXcelMKwUH7tuPH6TwUbpXufdzl3/I3FteHv+FDKhT70si7O+sp7uKJyLacMTvGWmemyvEkUSLyr5sujfW+u5yJK5696dNmiOzkF9T1OLBcEG5HH0ZfhrJ6G+77ZoXWbVs7sbWnFmuVCFbGA2qS0gkI0M0BuyFtZyD+l9ko8fiwfh5v4zovIK2ZPRq+XbxSpesPRif+lGJogANQd9g+ZLoTkZZznWJ5Hf+O8h2jzlAE7j+snp5Evhomfn7TU2gDtc6umrp/ck3+qzDR9WPRrDYpeAj9v03Q9xiyFAt7tVHnF9cs7YAiVZ0nTCScb1SXWWg5/Jb7N0I1tHAFdUJ/UiMaoBZFUL2LTD6FJw92AIwMe8OUcWWvwdKgp6jfnxUt2+ibVO4ah6sNlncrVe3TuTqRTQl2KCIbdrk6JrPlbMVRPBblFvKZKDaTdas2bZafpUOct976QqDiZWQKSRzmkye2TZC+/hJNcUzi9krwdyRyQ6nfBV6ApaA8cfXVxgqb/sPGfBwxc8mNSYlCgAekYI2fES9S6ATs0b3csL2aEtBmSfFwJZ68e+TLIYDnnhmnN1lYJGxr1oGumgqOiBBs/u/actqEVp87dh5c1wNq67vk170G//5lBIebpGEKLJZ1tqOkkzfX3y9qtBogKvT1PFA0wcQh3KW+DUsk6bclXi8qHbRTf2sakPMDLtSWU7kMOJbGVFPbhlkOJbpRaUrgaeFTGQi7eFlZOvijG290UAXRYwhcTYTeabwKYn0B5/AZ85ohhHED2u71KvPoVYdb7TzRZS3nsPDBC6udbSs/E3s+TA/Pj7Qh0BHx9bNZcZPqiHQw/vttAQMW5LlsmZ0v2/12pMyuDy07T/ODN/vfae9t4EREobccNhfCw0W0ZVEzt8eMjR+ruekSCwAiN8XUYJMtEK+9GbidGUlWvDxzs2Rrfbrct426EyU7dlLF/SgcO5KVTSGEcHg1wJYUmqmGnhtQ+7aQD2D2bW0VtgZr6KzHX8RuwLWXUGaOemVzkcuzq3GQOGjL0mJxhSWlsmAGg9K54T3RckU57dMlew0dELknsslcAZ581ZB3LeJAKmXNK/YXaSdq7/V6EF8oOwJx6bjP3V8SBHLI68vzzy/xnL+p7k7ojhewa7uuZ7lkN84o3E5YeLn0hcg1fXgeVD4fFdSYUmPyXUezSp0ITL7oBFfNiyb/XfjKHZjRvO7ZxYAqRfpBPEAxWJklr6Yn1IKVP03aSUZ8cX55GszbSIaoikMvWkcmwmH9j9dKjTr6w5rVRaewgsoHiOGJPihc94yYqUqU3sFrXJo3NBsSZ+8yLZpcLr0yj3gfd7WtUPSYuvBwCi/6FU6CfvLRIpCejkV/p8AWIgRVvrIUzhcGjzeFPbBaDbvetyhO/k3yAhLjQbjcJncVoUR34WtpgM0CoZiYXc0goM8ZOeBP2/AZkpiGcC+FDwZyVsRiGFxwSJqkdND5vUz0BndxsW9gb1GufaVoPkcPPeglw2x4Dr+wdfaAfP8Ao9Aw5p+XBstS9EcOzq2AOxDm9Xn3k8AaswlQm83aD02hEYHoIw96AR2OVwpMklSBaalMNaTMGzt+ueekMDoAxtOBVWUom1cBefnX36KjCJ3BYfnN+OYJOVWlQ3ta5G37JtLAQV4WGvhjYKTwEYX4DRFurcijUvSQ8qb1qO+jMM1wXQVK3HRDcSYnby39XJG+mv1/iaNm1XEC2wZPxLZXBC4HPzYOZxIKK8ZYlX1J2ylP6ebLIcVuRuKjMp0lPHVw7dQbBjkN7QKwUHYee5/22/9UkowWNIMFdqmLLaf31iWc88yvnofHLK2oO4uLAdIR8Cruh3F1Y3axa+hMucvvJRHdRH0ZMJB4oTWcaSawBz1fiqDHsvhmKjIdUBPE4V8WBblDUQ06IwtmI/LIdUPv4bpDpBrGmE4XbRZDUWUl1MC9KXPRpb+jCvSg/iWABOULDIEq3SEuTx4vlVJRug78mTFUvMhyPLOOysSERb+XCQJ50tYeNu6pu+txFt0Bvi7tA1B0spsKmb6RJPV1qwxlSx4z2wOgWNlLi+Ye/+tpBD8KqSHV2B1NPzCMOb1zrQtBx+NqQJtRz3NV3F5j0zVO7Zlps7gTzKynrIK0J/0Mi4rDQ/J04kezA29pYON8MXZ0s7LBF3yo5FHNmuW2RSzhdxMMr7iIHLF47CuFPpb1Ng2uIajhuvCFVtIIi3ntqz7s/aa6LW8E5r4Try4e0vQDvvN8kRkBOokSB1bjmWmO5FJ/N+26YMVz0/Z4bXKwo6ZEw0IcYiuv5bSWS0hf71lYAKV0LuRDBNGgxTbgP1OKLxZRgVlEKol12Wht/UrkoHdyX/fYjiqigy2Q8oQZKuGh7UfxHrFjxJJEjgYEGsvV4kK3S5NAJT6++sBnFeO9mvcdPTVYX8ElXpspRAyBFaIMgMNZFAy6bdxcxrUfKzVqKeRQT9l6o3LFGD2m2bW0RzfB9XPGUtZPn7BprEzbQ9sB8k+u/9m1LBwNItJRcuZ8RbgFYMvH3mzyAiKw3gPnJMtaEjYFMauhPdlNn8lSrcTMsmD6DMKTBhMgwG+fZv0rOUPBFah8dUegza210AAA" alt="" width="34" height="34">Sajid Sami Khan</a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#value">How I help</a>
+      <a href="#impact">Achievements</a>
+      <a href="#journey">Career</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+    </div>
+    <a class="nav-cta" href="#contact">Contact me</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="identity">
+        <img class="avatar" src="data:image/webp;base64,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" alt="Sajid Sami Khan" width="128" height="128">
+        <span class="avail"><i aria-hidden="true"></i>Open to senior operations roles</span>
+      </div>
+      <h1>Sajid Sami Khan</h1>
+      <p class="title">Global Operations Leader</p>
+      <ul class="focus" aria-label="Focus areas"><li>Service delivery</li><li>Customer experience</li><li>Business transformation</li></ul>
+      <p class="summary">Travel operations and customer experience leader with 17+ years in international travel operations and global customer service, across flights, hotels, car rentals and vacation rentals. At Expedia Group I led global Real-Time Escalations for Vrbo, its vacation rental platform, covering both travelers and property hosts. I also ran large multichannel service operations and build AI-assisted reporting tools with ChatGPT and Claude.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="#contact"><svg class="icon"><use href="#i-mail"/></svg>Contact me</a>
+        <a class="btn btn-line" href="#experience"><svg class="icon"><use href="#i-brief"/></svg>View experience</a>
+        <a class="btn btn-line" href="https://www.linkedin.com/in/sajidkhan37852/" rel="noopener"><svg class="icon"><use href="#i-link"/></svg>LinkedIn profile</a>
+      </div>
+      <div class="quick">
+        <span><svg class="icon"><use href="#i-pin"/></svg>Gurugram, India. Open to relocation</span>
+        <span><svg class="icon"><use href="#i-lang"/></svg>English, Hindi, Urdu</span>
+      </div>
+    </div>
+
+    <aside class="glance" aria-labelledby="glance-h">
+      <h2 id="glance-h">At a glance <small>Expedia Group</small></h2>
+      <dl>
+        <div><dt>Latest role</dt><dd>Global Operations Manager II, Vrbo Real-Time Escalations</dd></div>
+        <div><dt>Travel products</dt><dd>Flights, hotels, car rentals and vacation rentals</dd></div>
+        <div><dt>Platform</dt><dd>Vrbo vacation rentals: traveler and host escalations</dd></div>
+        <div><dt>Experience</dt><dd>17+ years in international travel operations and customer experience</dd></div>
+        <div><dt>Team scale</dt><dd>150+ FTE across 10 markets and sites</dd></div>
+        <div><dt>Specialism</dt><dd>Escalations, service recovery, SLA and quality governance, automation</dd></div>
+        <div><dt>Travel systems</dt><dd>Sabre GDS, end-to-end flight booking</dd></div>
+        <div><dt>Recognition</dt><dd>Leader of the Year 2023, Expedia Group</dd></div>
+        <div><dt>Education</dt><dd>B.Com, University of Mumbai</dd></div>
+      </dl>
+    </aside>
+  </div>
+</header>
+
+<div class="employers">
+  <div class="wrap">
+    <p>Career with</p>
+    <ul>
+      <li>Expedia Group</li>
+      <li>Vrbo</li>
+      <li>dnata</li>
+      <li>[24]7.ai</li>
+      <li>WNS Global Services</li>
+    </ul>
+  </div>
+  <div class="wrap products-row">
+    <p>Travel products handled</p>
+    <ul class="products">
+      <li><svg class="icon"><use href="#i-plane"/></svg>Flights</li>
+      <li><svg class="icon"><use href="#i-bed"/></svg>Hotels</li>
+      <li><svg class="icon"><use href="#i-car"/></svg>Car rentals</li>
+      <li><svg class="icon"><use href="#i-home"/></svg>Vacation rentals</li>
+    </ul>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- About -->
+  <section class="block" id="about" aria-labelledby="about-h">
+    <div class="wrap about">
+      <div>
+        <div class="head" style="margin-bottom:20px">
+          <h2 id="about-h">About me</h2>
+        </div>
+        <p class="intro">A travel operations and customer experience leader, from hands-on flight booking to leading global escalations at Expedia Group.</p>
+        <p>17+ years in international travel operations, airline reservations, hospitality and global customer service, handling every core travel product: flights, hotels, car rentals and vacation rentals. My career spans Expedia Group, dnata International and WNS Global Services.</p>
+        <div class="facts-mini">
+          <div><b class="num">17+</b><span>years of experience</span></div>
+          <div><b class="num">4</b><span>companies, 7 roles</span></div>
+          <div><b class="num">150+</b><span>people led</span></div>
+          <div><b class="num">10+</b><span>global partner sites</span></div>
+        </div>
+      </div>
+      <ul class="summary-list">
+        <li>
+          <span class="ic"><svg class="icon"><use href="#i-plane"/></svg></span>
+          <div><h3>Flights, hotels and car rentals, end to end</h3><p>Hands-on with every core travel product: reservations, itinerary management, ticket issuance, changes and cancellations, and coordination with airlines and other suppliers, with international travel operations on Sabre GDS.</p></div>
+        </li>
+        <li>
+          <span class="ic"><svg class="icon"><use href="#i-alert"/></svg></span>
+          <div><h3>Vrbo traveler and host escalations</h3><p>Led global Real-Time Escalations for Vrbo, Expedia Group's vacation rental platform, handling high-severity, high-value cases for travelers and for hosts and property owners.</p></div>
+        </li>
+        <li>
+          <span class="ic"><svg class="icon"><use href="#i-team"/></svg></span>
+          <div><h3>People-centric leadership</h3><p>Led 150+ FTE through Team Leaders, Supervisors and Assistant Managers, with a focus on team development, ownership and service quality.</p></div>
+        </li>
+        <li>
+          <span class="ic"><svg class="icon"><use href="#i-shield"/></svg></span>
+          <div><h3>SLA and quality governance</h3><p>SLA and quality governance, escalation and incident management, and compensation governance that balances customer advocacy with payout accuracy.</p></div>
+        </li>
+        <li>
+          <span class="ic"><svg class="icon"><use href="#i-spark"/></svg></span>
+          <div><h3>Reporting automation with AI</h3><p>AI-assisted tools built with ChatGPT and Claude that improve operational visibility and traveler experience, from quality and attendance dashboards to rosters.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Value -->
+  <section class="block alt" id="value" aria-labelledby="value-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="value-h">How I can help your organization</h2>
+        <p>The value I bring to a travel, hospitality or customer operations team, and the record behind each point.</p>
+      </div>
+      <div class="values">
+        <article class="value-card">
+          <span class="ic"><svg class="icon"><use href="#i-team"/></svg></span>
+          <h3>Run and scale service operations</h3>
+          <p>Large multichannel, multi-site teams that run on clear SLAs, real-time KPIs and leaders who own their numbers.</p>
+          <p class="proof"><svg class="icon"><use href="#i-check"/></svg><span><b>Track record:</b> 150+ FTE across 10 markets and sites; under-30-second response times at 90% adherence.</span></p>
+        </article>
+        <article class="value-card">
+          <span class="ic"><svg class="icon"><use href="#i-alert"/></svg></span>
+          <h3>Resolve high-stakes escalations</h3>
+          <p>Escalation frameworks, severity-based prioritization and service recovery for both sides of a marketplace, customers and partners such as property hosts.</p>
+          <p class="proof"><svg class="icon"><use href="#i-check"/></svg><span><b>Track record:</b> 15% fewer repeat escalations and 98%+ traveler satisfaction on critical cases at Vrbo.</span></p>
+        </article>
+        <article class="value-card">
+          <span class="ic"><svg class="icon"><use href="#i-shield"/></svg></span>
+          <h3>Protect revenue and margin</h3>
+          <p>Compensation and commercial governance that balances customer advocacy with payout accuracy and cost control.</p>
+          <p class="proof"><svg class="icon"><use href="#i-check"/></svg><span><b>Track record:</b> about INR 3 million in financial exposure prevented or recovered across 1,200+ cases.</span></p>
+        </article>
+        <article class="value-card">
+          <span class="ic"><svg class="icon"><use href="#i-chart"/></svg></span>
+          <h3>Free up leadership time</h3>
+          <p>Automated reports and self-service dashboards, so supervisors and managers spend time on people and customers, not spreadsheets.</p>
+          <p class="proof"><svg class="icon"><use href="#i-check"/></svg><span><b>Track record:</b> 25+ reports and workflows automated, 55% less manual reporting, about 280 hours a month released.</span></p>
+        </article>
+        <article class="value-card">
+          <span class="ic"><svg class="icon"><use href="#i-spark"/></svg></span>
+          <h3>Put AI to work in operations</h3>
+          <p>Practical AI-assisted tools, built with ChatGPT and Claude, that teams adopt in day-to-day work.</p>
+          <p class="proof"><svg class="icon"><use href="#i-check"/></svg><span><b>Track record:</b> quality and attendance dashboards, a performance dashboard, a weekly business review generator and RosterBot.</span></p>
+        </article>
+        <article class="value-card">
+          <span class="ic"><svg class="icon"><use href="#i-plane"/></svg></span>
+          <h3>Bring travel expertise from front line to leadership</h3>
+          <p>Hands-on knowledge of how flights, hotels, car rentals and vacation rentals really work, from booking to disruption, so decisions fit the customer and the operation.</p>
+          <p class="proof"><svg class="icon"><use href="#i-check"/></svg><span><b>Track record:</b> flights, hotels and car rentals across my career, Sabre GDS at WNS and dnata, through to global traveler and host escalations for Vrbo at Expedia Group.</span></p>
+        </article>
+      </div>
+
+      <div class="fit-grid">
+        <div class="panel">
+          <h3>Where I fit best</h3>
+          <p>Organizations where service quality, escalations and efficiency matter.</p>
+          <ul class="fit">
+            <li><svg class="icon"><use href="#i-plane"/></svg>Online travel agencies and travel companies</li>
+            <li><svg class="icon"><use href="#i-globe"/></svg>Airlines and travel management companies</li>
+            <li><svg class="icon"><use href="#i-sites"/></svg>Vacation rental, short-stay and hospitality platforms</li>
+            <li><svg class="icon"><use href="#i-net"/></svg>Customer experience and BPO providers</li>
+            <li><svg class="icon"><use href="#i-gauge"/></svg>Any business scaling customer support or escalations</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>How I'd start in a new role</h3>
+          <p>A simple 90-day approach I'd adapt to each team.</p>
+          <ol class="steps">
+            <li><span class="n num">1</span><div><b>Listen and diagnose</b><span>First 30 days: meet teams, partners and stakeholders; review SLA, quality, escalation and cost data; find the biggest gaps.</span></div></li>
+            <li><span class="n num">2</span><div><b>Stabilize and govern</b><span>Days 31–60: set clear ownership, escalation paths and KPI reviews; fix the top service and quality issues.</span></div></li>
+            <li><span class="n num">3</span><div><b>Automate and scale</b><span>Days 61–90: automate manual reporting, give supervisors self-service dashboards, and agree a roadmap for the next stage.</span></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact -->
+  <section class="block" id="impact" aria-labelledby="impact-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="impact-h">Key achievements</h2>
+        <p>Measured results from leading global travel and customer operations.</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><b class="num">150<small>+</small></b><span>FTE led in global operations</span></div>
+        <div class="metric"><b class="num">10</b><span>markets and sites in global operations</span></div>
+        <div class="metric"><b class="num">₹3<small>M</small></b><span>approx. INR 3 million in financial exposure prevented or recovered across 1,200+ cases and transactions</span></div>
+        <div class="metric"><b class="num">55<small>%</small></b><span>less manual reporting after automating 25+ operational reports and workflows</span></div>
+        <div class="metric"><b class="num">280<small>hrs</small></b><span>a month released through operational automation</span></div>
+        <div class="metric"><b class="num">20<small>%</small></b><span>higher operational productivity through process transformation</span></div>
+        <div class="metric"><b class="num">98<small>%+</small></b><span>traveler satisfaction across critical escalations</span></div>
+        <div class="metric"><b class="num">15<small>%</small></b><span>fewer repeat escalations through proactive risk alerts and severity-based prioritization</span></div>
+      </div>
+      <div class="award">
+        <span class="medal"><svg class="icon"><use href="#i-award"/></svg></span>
+        <div>
+          <h3>Leader of the Year 2023, Expedia Group</h3>
+          <p>Recognized for strong leadership and operational impact.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Competencies -->
+  <section class="block alt" id="competencies" aria-labelledby="comp-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="comp-h">Core competencies</h2>
+        <p>Three areas I bring to a travel or customer operations team.</p>
+      </div>
+      <div class="comp-groups">
+        <div class="comp-group">
+          <div class="gh"><span class="ic"><svg class="icon"><use href="#i-plane"/></svg></span><h3>Travel operations</h3></div>
+          <ul>
+            <li><svg class="icon"><use href="#i-check"/></svg>Travel operations management</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Vacation rental operations (Vrbo)</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>International flight reservations</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>End-to-end flight booking</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Hotel and car rental bookings</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Sabre GDS</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Ticket issuance, changes and cancellations</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Travel itinerary management</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Airline and travel agency coordination</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>International traveler support</li>
+          </ul>
+        </div>
+        <div class="comp-group">
+          <div class="gh"><span class="ic"><svg class="icon"><use href="#i-alert"/></svg></span><h3>Customer experience</h3></div>
+          <ul>
+            <li><svg class="icon"><use href="#i-check"/></svg>High-value traveler and host escalations</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Escalation management</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Service recovery</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Premium customer experience</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Travel disruption and incident management</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Customer satisfaction (CSAT)</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>First-contact resolution (FCR)</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Confidentiality and sensitive information handling</li>
+          </ul>
+        </div>
+        <div class="comp-group">
+          <div class="gh"><span class="ic"><svg class="icon"><use href="#i-team"/></svg></span><h3>Leadership and governance</h3></div>
+          <ul>
+            <li><svg class="icon"><use href="#i-check"/></svg>Operational leadership and team development</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>People management</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Stakeholder and vendor management</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Cross-functional collaboration</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Service quality and SLA governance</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Workforce management (WFM)</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Process improvement and automation</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>AI-assisted automation</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>KPI reporting and dashboards</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Career journey -->
+  <section class="block" id="journey" aria-labelledby="journey-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="journey-h">Career journey</h2>
+        <p>From travel reservations in Mumbai to leading global escalations at Expedia Group.</p>
+      </div>
+      <div class="journey">
+        <div class="panel">
+          <h3>Time with each company</h3>
+          <p>Each bar is drawn to scale by months worked, from May 2007.</p>
+          <div class="tl">
+            <div class="tl-bar" role="img" aria-label="WNS 2007 to 2009, [24]7.ai 2009 to 2018, dnata 2018 to 2021, Expedia Group 2022 to 2026">
+              <div class="seg-wns">WNS</div>
+              <div class="seg-247">[24]7.ai</div>
+              <div class="seg-dn">dnata</div>
+              <div class="seg-ex">Expedia Group</div>
+            </div>
+            <div class="tl-axis num" aria-hidden="true">
+              <span style="left:0">2007</span>
+              <span class="hide-sm" style="left:13.8%">2010</span>
+              <span class="hide-sm" style="left:34.5%">2014</span>
+              <span style="left:55.2%">2018</span>
+              <span style="left:75.9%">2022</span>
+              <span style="left:100%">2026</span>
+            </div>
+            <ul class="tl-legend">
+              <li><i style="background:#6F86A6"></i><div><b>WNS Global Services</b><span class="num">Mumbai, May 2007 – Dec 2009</span></div></li>
+              <li><i style="background:#3E5F8A"></i><div><b>[24]7.ai</b><span class="num">Bangalore, Dec 2009 – Jul 2018</span></div></li>
+              <li><i style="background:#1F4572"></i><div><b>dnata International</b><span class="num">Bangalore, Jul 2018 – Dec 2021</span></div></li>
+              <li><i style="background:#E3B451"></i><div><b>Expedia Group</b><span class="num">Gurugram, Jan 2022 – Sep 2026</span></div></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Seven roles, steadily up</h3>
+          <p>Each step is a role, in the order I held them.</p>
+          <ol class="ladder">
+            <li style="--i:0"><span class="yr num">2007</span><span class="bar"></span><span class="txt"><span class="rl">Customer Service Associate, Travel Reservations</span><br><span class="co">WNS Global Services</span></span></li>
+            <li style="--i:1"><span class="yr num">2009</span><span class="bar"></span><span class="txt"><span class="rl">Senior Customer Service Executive</span><br><span class="co">[24]7.ai</span></span></li>
+            <li style="--i:2"><span class="yr num">2015</span><span class="bar"></span><span class="txt"><span class="rl">Assistant Team Leader</span><br><span class="co">[24]7.ai</span></span></li>
+            <li style="--i:3"><span class="yr num">2018</span><span class="bar"></span><span class="txt"><span class="rl">Operations Team Leader, International Travel</span><br><span class="co">dnata International</span></span></li>
+            <li style="--i:4"><span class="yr num">2022</span><span class="bar"></span><span class="txt"><span class="rl">Traveler Service Supervisor</span><br><span class="co">Expedia Group</span></span></li>
+            <li style="--i:5"><span class="yr num">2023</span><span class="bar"></span><span class="txt"><span class="rl">Manager II, Chat &amp; Back-Office</span><br><span class="co">Expedia Group</span></span></li>
+            <li style="--i:6"><span class="yr num">2025</span><span class="bar"></span><span class="txt"><span class="rl">Global Operations Manager II</span><br><span class="co">Expedia Group, Vrbo</span></span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="block alt" id="experience" aria-labelledby="exp-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="exp-h">Professional experience</h2>
+        <p>Full detail for every role, most recent first. Across these roles I have handled flights, hotels, car rentals and vacation rentals.</p>
+      </div>
+
+      <div class="company">
+        <div class="co-head">
+          <span class="co-mark" aria-hidden="true">EG</span>
+          <h3>Expedia Group</h3>
+          <p><svg class="icon"><use href="#i-pin"/></svg>Gurugram, India</p>
+          <p class="num"><svg class="icon"><use href="#i-clock"/></svg>Jan 2022 – Sep 2026</p>
+          <p><svg class="icon"><use href="#i-sites"/></svg>Vrbo vacation rentals</p>
+        </div>
+        <div class="roles">
+          <article class="role current">
+            <div class="role-top">
+              <h4>Global Operations Manager II, Vrbo Real-Time Escalations</h4>
+              <span class="dates num">Jan 2025 – Sep 2026</span>
+            </div>
+            <p class="role-intro">Vrbo is Expedia Group's vacation rental platform, connecting travelers with hosts and property owners. I led escalations on both sides of the marketplace.</p>
+            <ul class="chips"><li>Travelers and hosts</li><li>98%+ satisfaction on critical escalations</li><li>15% fewer repeat escalations</li><li>Global scope</li></ul>
+            <ul class="bul">
+              <li>Directed global Real-Time Escalation operations for high-severity and high-value traveler and host cases across Vrbo.</li>
+              <li>Reduced repeat escalations by 15% by implementing proactive risk alerts and severity-based prioritization.</li>
+              <li>Achieved 98%+ traveler satisfaction across critical escalations through strong case ownership and resolution discipline.</li>
+              <li>Established escalation frameworks that strengthened case ownership, accountability and resolution turnaround.</li>
+              <li>Managed complex traveler situations requiring urgent intervention, service recovery and stakeholder coordination.</li>
+              <li>Coordinated with Legal, Finance, Product, Engineering and Communications on critical traveler and host incidents.</li>
+              <li>Developed Power BI, Salesforce and automated reporting dashboards, including an automated weekly business review, to improve operational visibility and decision-making.</li>
+              <li>Strengthened traveler compensation governance, balancing customer advocacy, payout accuracy and commercial considerations.</li>
+              <li>Handled sensitive traveler information and high-value cases with strict confidentiality and governance.</li>
+            </ul>
+          </article>
+
+          <article class="role">
+            <div class="role-top">
+              <h4>Manager II, Chat &amp; Back-Office Operations</h4>
+              <span class="dates num">Dec 2023 – Dec 2024</span>
+            </div>
+            <ul class="chips"><li>150+ FTE</li><li>Under 30-second response</li><li>90% adherence</li></ul>
+            <ul class="bul">
+              <li>Led a 150+ FTE multichannel operation through 8 Team Leaders, 5 Supervisors and 2 Assistant Managers.</li>
+              <li>Achieved under-30-second response times with 90% adherence.</li>
+              <li>Introduced workflow improvements and automation that improved response times and operational accuracy.</li>
+              <li>Managed service delivery, customer experience, operational performance and workforce efficiency; strengthened quality governance and back-office action controls.</li>
+            </ul>
+          </article>
+
+          <article class="role">
+            <div class="role-top">
+              <h4>Traveler Service Supervisor</h4>
+              <span class="dates num">Jan 2022 – Dec 2023</span>
+            </div>
+            <ul class="chips"><li>10+ global partner sites</li></ul>
+            <ul class="bul">
+              <li>Managed frontline traveler service delivery across 10+ global partner sites.</li>
+              <li>Strengthened customer experience, SLA performance, first-contact resolution and operational efficiency.</li>
+              <li>Supported complex traveler escalations and service recovery through structured coordination and follow-through.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+
+      <div class="company">
+        <div class="co-head">
+          <span class="co-mark" aria-hidden="true">DN</span>
+          <h3>dnata International</h3>
+          <p><svg class="icon"><use href="#i-pin"/></svg>Bangalore, India</p>
+          <p class="num"><svg class="icon"><use href="#i-clock"/></svg>Jul 2018 – Dec 2021</p>
+        </div>
+        <div class="roles">
+          <article class="role">
+            <div class="role-top">
+              <h4>Operations Team Leader, International Travel Operations</h4>
+              <span class="dates num">Jul 2018 – Dec 2021</span>
+            </div>
+            <ul class="chips"><li>Sabre GDS</li><li>Flight reservations</li><li>Contractual SLAs</li></ul>
+            <ul class="bul">
+              <li>Oversaw international travel operations using Sabre GDS and internal travel platforms.</li>
+              <li>Oversaw flight reservation and booking operations, including itinerary changes and coordination with airlines and travel stakeholders.</li>
+              <li>Managed travel operations workflows, service quality, operational compliance and workforce scheduling.</li>
+              <li>Partnered with workforce management (WFM) and operations stakeholders to meet contractual SLAs.</li>
+              <li>Managed team productivity, service efficiency, operational accuracy and revenue optimization.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+
+      <div class="company">
+        <div class="co-head">
+          <span class="co-mark" aria-hidden="true">24</span>
+          <h3>[24]7.ai</h3>
+          <p><svg class="icon"><use href="#i-pin"/></svg>Bangalore, India</p>
+          <p class="num"><svg class="icon"><use href="#i-clock"/></svg>Dec 2009 – Jul 2018</p>
+        </div>
+        <div class="roles">
+          <article class="role">
+            <div class="role-top">
+              <h4>Assistant Team Leader</h4>
+              <span class="dates num">Sep 2015 – Jul 2018</span>
+            </div>
+            <ul class="bul">
+              <li>Led customer service teams focused on customer satisfaction, service quality and operational performance.</li>
+              <li>Managed escalations, coaching, training and performance improvement; supported process transitions.</li>
+            </ul>
+          </article>
+          <article class="role">
+            <div class="role-top">
+              <h4>Senior Customer Service Executive</h4>
+              <span class="dates num">Dec 2009 – Sep 2015</span>
+            </div>
+            <ul class="bul">
+              <li>Managed UK customer support operations, including customer escalations and back-office service delivery.</li>
+              <li>Supported SLA adherence, process improvements and customer issue resolution.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+
+      <div class="company">
+        <div class="co-head">
+          <span class="co-mark" aria-hidden="true">WN</span>
+          <h3>WNS Global Services</h3>
+          <p><svg class="icon"><use href="#i-pin"/></svg>Mumbai, India</p>
+          <p class="num"><svg class="icon"><use href="#i-clock"/></svg>May 2007 – Dec 2009</p>
+        </div>
+        <div class="roles">
+          <article class="role">
+            <div class="role-top">
+              <h4>Customer Service Associate, Travel Reservations</h4>
+              <span class="dates num">May 2007 – Dec 2009</span>
+            </div>
+            <ul class="chips"><li>End-to-end flight booking</li><li>Ticket issuance</li></ul>
+            <ul class="bul">
+              <li>Handled end-to-end flight reservations and travel bookings: booking creation, itinerary management, ticket issuance, cancellations and amendments.</li>
+              <li>Supported international travel bookings and coordinated with airlines and travel stakeholders.</li>
+              <li>Assisted customers with travel enquiries, booking changes and reservation support.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="block" id="projects" aria-labelledby="proj-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="proj-h">AI-assisted projects</h2>
+        <p>Tools I built with ChatGPT and Claude to give supervisors and leaders better visibility and save manual effort.</p>
+      </div>
+      <div class="projects">
+        <article class="project">
+          <div class="p-top"><span class="ic"><svg class="icon"><use href="#i-dash"/></svg></span><div><h3>Automated quality form and attendance dashboard</h3><p class="what">Quality tracking and attendance visibility</p></div></div>
+          <p class="desc">Brings all quality data into one place, with access for every supervisor, for more efficient quality tracking. An automated attendance dashboard gives clear visibility of attendance and shrinkage.</p>
+          <p class="outcome"><svg class="icon"><use href="#i-check"/></svg>One shared view of quality, attendance and shrinkage for all supervisors</p>
+          <ul class="tags" aria-label="Built with"><li>ChatGPT</li><li>Claude</li></ul>
+        </article>
+        <article class="project">
+          <div class="p-top"><span class="ic"><svg class="icon"><use href="#i-chart"/></svg></span><div><h3>Performance dashboard</h3><p class="what">Team performance tracking and review</p></div></div>
+          <p class="desc">Tracks and reviews team performance metrics, so leaders can follow results and act on them from a single view.</p>
+          <p class="outcome"><svg class="icon"><use href="#i-check"/></svg>Team performance reviewed in one place</p>
+          <ul class="tags" aria-label="Built with"><li>ChatGPT</li><li>Claude</li></ul>
+        </article>
+        <article class="project">
+          <div class="p-top"><span class="ic"><svg class="icon"><use href="#i-slides"/></svg></span><div><h3>VrboCare analysis and weekly business review</h3><p class="what">From Excel data to a one-slide summary</p></div></div>
+          <p class="desc">Analysis of VrboCare data, with a generator that turns Excel data into a one-slide PowerPoint summary of cancellations, booking values, payouts, eligibility tiers and case resolution.</p>
+          <p class="outcome"><svg class="icon"><use href="#i-check"/></svg>Weekly business review slide generated straight from Excel</p>
+          <ul class="tags" aria-label="Built with"><li>Excel</li><li>PowerPoint</li><li>ChatGPT</li><li>Claude</li></ul>
+        </article>
+        <article class="project">
+          <div class="p-top"><span class="ic"><svg class="icon"><use href="#i-cal"/></svg></span><div><h3>RosterBot</h3><p class="what">Browser-based workforce management tool</p></div></div>
+          <p class="desc">Generates quarterly agent rosters with fair off-day and weekend-off rotation (a maximum of five working days a week), continuity from the previous quarter, and Excel export.</p>
+          <p class="outcome"><svg class="icon"><use href="#i-check"/></svg>Fair, consistent quarterly rosters without manual planning</p>
+          <ul class="tags" aria-label="Built with"><li>HTML</li><li>JavaScript</li><li>Excel export</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="block alt" id="skills" aria-labelledby="skills-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="skills-h">Technical skills, education and languages</h2>
+      </div>
+      <div class="skills">
+        <div class="skillset">
+          <h3><svg class="icon"><use href="#i-plane"/></svg>Travel and service platforms</h3>
+          <ul class="tags"><li>Sabre GDS</li><li>Vrbo and VrboCare</li><li>Internal travel platforms</li><li>Salesforce</li><li>Salesforce Flow</li><li>Slack Workflow Builder</li></ul>
+        </div>
+        <div class="skillset">
+          <h3><svg class="icon"><use href="#i-chart"/></svg>Data and reporting</h3>
+          <ul class="tags"><li>Power BI</li><li>Tableau</li><li>Microsoft Excel (Advanced)</li><li>Microsoft PowerPoint</li></ul>
+        </div>
+        <div class="skillset">
+          <h3><svg class="icon"><use href="#i-spark"/></svg>AI and automation</h3>
+          <ul class="tags"><li>ChatGPT</li><li>Claude</li><li>AI-assisted tool building</li></ul>
+        </div>
+      </div>
+      <div class="creds">
+        <div class="cred"><span class="ic"><svg class="icon"><use href="#i-grad"/></svg></span><div><span>Education</span><b>Bachelor of Commerce (B.Com)</b><small>University of Mumbai, 2005</small></div></div>
+        <div class="cred"><span class="ic"><svg class="icon"><use href="#i-lang"/></svg></span><div><span>Languages</span><b>English, Hindi, Urdu</b></div></div>
+        <div class="cred"><span class="ic"><svg class="icon"><use href="#i-pin"/></svg></span><div><span>Location</span><b>Gurugram, India</b><small>Open to relocation</small></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap contact-grid">
+    <div>
+      <h2 id="contact-h">Looking for an operations leader?</h2>
+      <p class="lede">I'd be glad to talk about how I can help your team run better operations, resolve escalations faster and automate the work that slows you down.</p>
+      <div class="open-to">
+        <h3>Roles I'm open to</h3>
+        <ul>
+          <li><svg class="icon"><use href="#i-check"/></svg>Operations Manager or Senior Manager, Operations</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Customer experience and escalations leadership</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Travel, OTA and hospitality operations leadership</li>
+        </ul>
+      </div>
+    </div>
+    <div class="channels">
+      <div class="channel">
+        <span class="ic"><svg class="icon"><use href="#i-mail"/></svg></span>
+        <div>
+          <span class="label">Email</span>
+          <span class="value" id="email">sajid.khan37852@gmail.com</span>
+          <div class="row">
+            <button type="button" class="btn btn-gold" id="copyEmail">Copy email</button>
+            <a class="btn btn-line" href="mailto:sajid.khan37852@gmail.com">Open in mail app</a>
+          </div>
+          <p class="status" id="copyStatus" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="channel">
+        <span class="ic"><svg class="icon"><use href="#i-link"/></svg></span>
+        <div>
+          <span class="label">LinkedIn</span>
+          <span class="value">linkedin.com/in/sajidkhan37852</span>
+          <div class="row">
+            <a class="btn btn-gold" href="https://www.linkedin.com/in/sajidkhan37852/" rel="noopener">Open LinkedIn profile</a>
+          </div>
+        </div>
+      </div>
+      <div class="channel">
+        <span class="ic"><svg class="icon"><use href="#i-phone"/></svg></span>
+        <div>
+          <span class="label">Phone</span>
+          <span class="value num">+91 97317 76808</span>
+          <div class="row">
+            <a class="btn btn-line" href="tel:+919731776808">Call</a>
+          </div>
+        </div>
+      </div>
+      <div class="channel">
+        <span class="ic"><svg class="icon"><use href="#i-pin"/></svg></span>
+        <div>
+          <span class="label">Based in</span>
+          <span class="value">Gurugram, India</span>
+          <p class="status">Open to relocation</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Sajid Sami Khan</span>
+    <span>Global Operations Leader</span>
+    <a href="https://www.linkedin.com/in/sajidkhan37852/" rel="noopener" style="color:var(--navy-ink)">LinkedIn</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.getElementById('copyEmail');
+  var status = document.getElementById('copyStatus');
+  if (!btn) return;
+  btn.addEventListener('click', function () {
+    var text = document.getElementById('email').textContent.trim();
+    var done = function () {
+      btn.textContent = 'Copied';
+      status.textContent = 'Email address copied to your clipboard.';
+      setTimeout(function () { btn.textContent = 'Copy email'; }, 2200);
+    };
+    var fail = function () { status.textContent = 'Copy is blocked here. Select the address above to copy it.'; };
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fail); }
+      else { fail(); }
+    } catch (e) { fail(); }
+  });
+})();
+</script>
+</body>
+</html>
