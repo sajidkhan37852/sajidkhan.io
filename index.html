@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sajid Sami Khan Portfolio</title>
-<meta name="claude:search" content="A personal portfolio page for a global operations leader in travel and customer experience. Visitors read a career summary, key achievements, competencies, a career timeline, role-by-role experience, AI-assisted projects and contact details. Navy and gold executive-profile look with white content sections. Also known as an online resume or CV website.">
-<meta name="description" content="Sajid Sami Khan, Global Operations Leader with 17+ years in international travel operations across flights, hotels, car rentals and vacation rentals, customer experience and service delivery.">
+<meta name="claude:search" content="A personal portfolio page for a global operations leader in travel and customer experience. Visitors read a career summary, key achievements, competencies, a career timeline, role-by-role experience, AI-assisted projects, the online learning platform he founded and contact details. Navy and gold executive-profile look with white content sections. Also known as an online resume or CV website.">
+<meta name="description" content="Sajid Sami Khan, Global Operations Leader with 17+ years in international travel operations across flights, hotels, car rentals and vacation rentals, customer experience and service delivery. Founder of Upskyll, practical online courses in travel, customer service, data tools, AI and careers.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -301,6 +301,30 @@ section.block.alt { background: var(--surface); border-top: 1px solid var(--rule
 .cred b { display: block; font-weight: 700; line-height: 1.35; }
 .cred small { display: block; color: var(--muted); font-size: .9rem; margin-top: 2px; }
 
+/* Upskyll venture */
+.venture { background: var(--navy); color: var(--navy-ink); padding: clamp(56px, 8vw, 96px) 0; }
+.venture-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: start; }
+.venture h2 { margin-top: 18px; font-size: clamp(2rem, 4.4vw, 3rem); font-weight: 800; letter-spacing: -.02em; line-height: 1.08; }
+.venture .lede { margin-top: 16px; color: var(--navy-muted); font-size: 1.08rem; max-width: 34em; }
+.v-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 28px; }
+.v-stats div { border-top: 3px solid var(--gold-bright); padding-top: 10px; }
+.v-stats b { display: block; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; line-height: 1; letter-spacing: -.02em; }
+.v-stats span { display: block; margin-top: 6px; color: var(--navy-muted); font-size: .9rem; line-height: 1.35; }
+.v-free { display: flex; gap: 10px; align-items: flex-start; margin-top: 24px; font-weight: 600; }
+.v-free .icon { width: 18px; height: 18px; color: var(--gold-bright); stroke-width: 2.4; margin-top: 3px; }
+.venture .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.tracks { background: var(--surface); color: var(--ink); border-radius: 12px; padding: 24px; border-top: 4px solid var(--gold-bright); box-shadow: 0 24px 60px -24px rgba(0,0,0,.45); }
+.tracks h3 { font-size: 1.1rem; font-weight: 700; }
+.tracks ul { margin-top: 12px; }
+.tracks li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; padding: 10px 0; border-top: 1px solid var(--rule); }
+.tracks li b { font-weight: 700; }
+.tracks li small { grid-column: 1; color: var(--muted); font-size: .88rem; line-height: 1.4; }
+.tracks li span { grid-column: 2; grid-row: 1; color: var(--muted); font-weight: 600; font-size: .9rem; white-space: nowrap; }
+.tracks .how { margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--rule); color: var(--muted); font-size: .94rem; }
+.tracks .how b { color: var(--ink); }
+@media (max-width: 860px) { .venture-grid { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .v-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
 /* Contact */
 .contact { background: var(--navy); color: var(--navy-ink); padding: clamp(56px, 8vw, 96px) 0; }
 .contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: start; }
@@ -409,6 +433,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <a href="#about">About</a>
       <a href="#value">How I help</a>
       <a href="#impact">Achievements</a>
+      <a href="#upskyll">Upskyll</a>
       <a href="#journey">Career</a>
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
@@ -451,6 +476,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <div><dt>Specialism</dt><dd>Escalation process design, vendor management, service recovery, SLA and quality governance, automation</dd></div>
         <div><dt>Travel systems</dt><dd>Sabre GDS, end-to-end flight booking</dd></div>
         <div><dt>Recognition</dt><dd>Leader of the Year 2023, Expedia Group</dd></div>
+        <div><dt>Founder</dt><dd><a href="https://www.upskyll.in" rel="noopener">Upskyll</a>, online courses for job-ready skills</dd></div>
         <div><dt>Education</dt><dd>B.Com, University of Mumbai</dd></div>
       </dl>
     </aside>
@@ -631,6 +657,42 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
           <h3>Leader of the Year 2023, Expedia Group</h3>
           <p>Recognized for strong leadership and operational impact.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Upskyll -->
+  <section class="venture" id="upskyll" aria-labelledby="upskyll-h">
+    <div class="wrap venture-grid">
+      <div>
+        <span class="avail">Founder</span>
+        <h2 id="upskyll-h">Upskyll: learn the basics before your next career step</h2>
+        <p class="lede">I founded Upskyll, an online learning platform that helps people build practical, job-ready skills before they go after a new role or the next step in their career. The courses come from the everyday work of the travel and customer operations teams I have led: ticketing, escalations, workforce planning, reporting and leading people, plus AI skills for work and for creators.</p>
+        <div class="v-stats">
+          <div><b class="num">29</b><span>courses</span></div>
+          <div><b class="num">348</b><span>lessons</span></div>
+          <div><b class="num">3,045</b><span>quiz and test questions</span></div>
+          <div><b class="num">7</b><span>topics</span></div>
+        </div>
+        <p class="v-free"><svg class="icon"><use href="#i-check"/></svg><span>The first lesson of every course is free, with no card needed.</span></p>
+        <div class="actions">
+          <a class="btn btn-gold" href="https://www.upskyll.in" rel="noopener"><svg class="icon"><use href="#i-link"/></svg>Visit upskyll.in</a>
+          <a class="btn btn-line" href="https://upskyll.in/#courses" rel="noopener"><svg class="icon"><use href="#i-grad"/></svg>Explore courses</a>
+        </div>
+      </div>
+      <div class="tracks">
+        <h3>What you can learn</h3>
+        <ul>
+          <li><b>Travel and tourism</b><span class="num">5 courses</span><small>Ticketing, GDS, hotels, holiday homes and selling travel</small></li>
+          <li><b>Customer service and operations</b><span class="num">3 courses</span><small>Service, escalations and workforce planning</small></li>
+          <li><b>Office and data tools</b><span class="num">5 courses</span><small>Excel, Word, PowerPoint, SQL and Power BI</small></li>
+          <li><b>AI skills</b><span class="num">3 courses</span><small>Use AI tools well and safely at work</small></li>
+          <li><b>AI for creators</b><span class="num">7 courses</span><small>Claude, content, ebooks, freelancing and automations</small></li>
+          <li><b>Leadership and productivity</b><span class="num">4 courses</span><small>Lead a team, manage time and projects, resolve conflict</small></li>
+          <li><b>Career and communication</b><span class="num">2 courses</span><small>Land the job and communicate clearly at work</small></li>
+        </ul>
+        <p class="how"><b>How every course works:</b> 12 short lessons with worked examples, a quiz after each lesson, a mid-course test and a final exam. Pass with 70% to earn a certificate of completion you can add to LinkedIn.</p>
+        <p class="how"><b>Learning paths</b> put courses in the right order for a role, such as Travel desk professional, New team leader, Data and reporting, AI-ready professional and Job-ready. Free tools include a salary calculator, a resume checker and a staffing calculator.</p>
       </div>
     </div>
   </section>
