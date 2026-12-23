@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sajid Sami Khan Portfolio</title>
+<meta name="claude:search" content="A personal portfolio page for a global operations leader in travel and customer experience. Visitors read a career summary, key achievements, competencies, a career timeline, role-by-role experience, AI-assisted projects and contact details. Navy and gold executive-profile look with white content sections. Also known as an online resume or CV website.">
 <meta name="description" content="Sajid Sami Khan, Global Operations Leader with 17+ years in international travel operations across flights, hotels, car rentals and vacation rentals, customer experience and service delivery.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -147,6 +148,9 @@ a { color: inherit; }
 .value-card > p { color: var(--muted); }
 .value-card .proof { display: flex; gap: 10px; align-items: flex-start; margin-top: 6px; padding-top: 12px; border-top: 1px dashed var(--rule); color: var(--ink); font-size: .94rem; }
 .value-card .proof .icon { width: 18px; height: 18px; color: var(--gold); stroke-width: 2.6; margin-top: 3px; }
+.value-card.feature { grid-column: 1 / -1; border-color: var(--gold); }
+.alt .value-card.feature { background: var(--tint); }
+.value-card.feature > p { max-width: 62em; }
 .fit-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 18px; margin-top: 18px; }
 .fit { margin-top: 16px; display: grid; gap: 10px; }
 .fit li { display: flex; gap: 12px; align-items: center; padding: 10px 14px; border-radius: 8px; background: var(--tint); font-weight: 600; font-size: .96rem; }
@@ -423,8 +427,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       </div>
       <h1>Sajid Sami Khan</h1>
       <p class="title">Global Operations Leader</p>
-      <ul class="focus" aria-label="Focus areas"><li>Service delivery</li><li>Customer experience</li><li>Business transformation</li></ul>
-      <p class="summary">Travel operations and customer experience leader with 17+ years in international travel operations and global customer service, across flights, hotels, car rentals and vacation rentals. At Expedia Group I led global Real-Time Escalations for Vrbo, its vacation rental platform, covering both travelers and property hosts. I also ran large multichannel service operations and build AI-assisted reporting tools with ChatGPT and Claude.</p>
+      <ul class="focus" aria-label="Focus areas"><li>Service delivery</li><li>Customer experience</li><li>Escalation process design</li><li>Vendor management</li><li>Business transformation</li></ul>
+      <p class="summary">Travel operations and customer experience leader with 17+ years in international travel operations and global customer service, across flights, hotels, car rentals and vacation rentals. At Expedia Group I built escalation processes from scratch for flights, hotels, cars and activities, and later for Vrbo vacation rentals, where I led global Real-Time Escalations for travelers and property hosts. I also set escalation standards for outsourced vendor partners, ran large multichannel service operations and build AI-assisted reporting tools with ChatGPT and Claude.</p>
       <div class="actions">
         <a class="btn btn-gold" href="#contact"><svg class="icon"><use href="#i-mail"/></svg>Contact me</a>
         <a class="btn btn-line" href="#experience"><svg class="icon"><use href="#i-brief"/></svg>View experience</a>
@@ -440,11 +444,11 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <h2 id="glance-h">At a glance <small>Expedia Group</small></h2>
       <dl>
         <div><dt>Latest role</dt><dd>Global Operations Manager II, Vrbo Real-Time Escalations</dd></div>
-        <div><dt>Travel products</dt><dd>Flights, hotels, car rentals and vacation rentals</dd></div>
+        <div><dt>Travel products</dt><dd>Flights, hotels, car rentals, activities and vacation rentals</dd></div>
         <div><dt>Platform</dt><dd>Vrbo vacation rentals: traveler and host escalations</dd></div>
         <div><dt>Experience</dt><dd>17+ years in international travel operations and customer experience</dd></div>
         <div><dt>Team scale</dt><dd>150+ FTE across 10 markets and sites</dd></div>
-        <div><dt>Specialism</dt><dd>Escalations, service recovery, SLA and quality governance, automation</dd></div>
+        <div><dt>Specialism</dt><dd>Escalation process design, vendor management, service recovery, SLA and quality governance, automation</dd></div>
         <div><dt>Travel systems</dt><dd>Sabre GDS, end-to-end flight booking</dd></div>
         <div><dt>Recognition</dt><dd>Leader of the Year 2023, Expedia Group</dd></div>
         <div><dt>Education</dt><dd>B.Com, University of Mumbai</dd></div>
@@ -470,6 +474,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <li><svg class="icon"><use href="#i-plane"/></svg>Flights</li>
       <li><svg class="icon"><use href="#i-bed"/></svg>Hotels</li>
       <li><svg class="icon"><use href="#i-car"/></svg>Car rentals</li>
+      <li><svg class="icon"><use href="#i-tag"/></svg>Activities</li>
       <li><svg class="icon"><use href="#i-home"/></svg>Vacation rentals</li>
     </ul>
   </div>
@@ -503,6 +508,14 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
           <div><h3>Vrbo traveler and host escalations</h3><p>Led global Real-Time Escalations for Vrbo, Expedia Group's vacation rental platform, handling high-severity, high-value cases for travelers and for hosts and property owners.</p></div>
         </li>
         <li>
+          <span class="ic"><svg class="icon"><use href="#i-flow"/></svg></span>
+          <div><h3>Escalation processes built from scratch</h3><p>At Expedia Group, created escalation processes from scratch for flights, hotels, cars and activities: SOPs, escalation guidelines and published agent articles that team members follow. Then set up back-office operations for voice escalation volumes and launched chat escalations. After moving to Vrbo, built the vacation-rental escalation process from scratch the same way, keeping stakeholders updated through Power BI dashboards.</p></div>
+        </li>
+        <li>
+          <span class="ic"><svg class="icon"><use href="#i-net"/></svg></span>
+          <div><h3>Vendor partner management</h3><p>Managed outsourced vendor partners and set the standard for how they handle customer escalations, with supervisor requests transferred to the internal team by voice and chat.</p></div>
+        </li>
+        <li>
           <span class="ic"><svg class="icon"><use href="#i-team"/></svg></span>
           <div><h3>People-centric leadership</h3><p>Led 150+ FTE through Team Leaders, Supervisors and Assistant Managers, with a focus on team development, ownership and service quality.</p></div>
         </li>
@@ -526,6 +539,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <p>The value I bring to a travel, hospitality or customer operations team, and the record behind each point.</p>
       </div>
       <div class="values">
+        <article class="value-card feature">
+          <span class="ic"><svg class="icon"><use href="#i-flow"/></svg></span>
+          <h3>Build escalation operations from scratch</h3>
+          <p>SOPs, escalation guidelines and agent articles that teams follow, new channels as volumes grow, stakeholder updates through Power BI dashboards, and clear escalation standards for outsourced vendor partners.</p>
+          <p class="proof"><svg class="icon"><use href="#i-check"/></svg><span><b>Track record:</b> at Expedia Group, built escalation processes from scratch for flights, hotels, cars and activities, then for Vrbo vacation rentals; set up back-office operations for voice escalation volumes, launched chat escalations, kept stakeholders updated through Power BI dashboards, and standardized how vendor partners transfer supervisor requests to the internal team by voice and chat.</span></p>
+        </article>
         <article class="value-card">
           <span class="ic"><svg class="icon"><use href="#i-team"/></svg></span>
           <h3>Run and scale service operations</h3>
@@ -644,6 +663,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
           <ul>
             <li><svg class="icon"><use href="#i-check"/></svg>High-value traveler and host escalations</li>
             <li><svg class="icon"><use href="#i-check"/></svg>Escalation management</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Escalation process design, SOPs and agent articles</li>
             <li><svg class="icon"><use href="#i-check"/></svg>Service recovery</li>
             <li><svg class="icon"><use href="#i-check"/></svg>Premium customer experience</li>
             <li><svg class="icon"><use href="#i-check"/></svg>Travel disruption and incident management</li>
@@ -657,7 +677,9 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
           <ul>
             <li><svg class="icon"><use href="#i-check"/></svg>Operational leadership and team development</li>
             <li><svg class="icon"><use href="#i-check"/></svg>People management</li>
-            <li><svg class="icon"><use href="#i-check"/></svg>Stakeholder and vendor management</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Stakeholder management</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Vendor and BPO partner management</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Vendor escalation standards</li>
             <li><svg class="icon"><use href="#i-check"/></svg>Cross-functional collaboration</li>
             <li><svg class="icon"><use href="#i-check"/></svg>Service quality and SLA governance</li>
             <li><svg class="icon"><use href="#i-check"/></svg>Workforce management (WFM)</li>
@@ -745,15 +767,15 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
               <span class="dates num">Jan 2025 – Sep 2026</span>
             </div>
             <p class="role-intro">Vrbo is Expedia Group's vacation rental platform, connecting travelers with hosts and property owners. I led escalations on both sides of the marketplace.</p>
-            <ul class="chips"><li>Travelers and hosts</li><li>98%+ satisfaction on critical escalations</li><li>15% fewer repeat escalations</li><li>Global scope</li></ul>
+            <ul class="chips"><li>Travelers and hosts</li><li>Escalation process built from scratch</li><li>98%+ satisfaction on critical escalations</li><li>15% fewer repeat escalations</li><li>Global scope</li></ul>
             <ul class="bul">
               <li>Directed global Real-Time Escalation operations for high-severity and high-value traveler and host cases across Vrbo.</li>
               <li>Reduced repeat escalations by 15% by implementing proactive risk alerts and severity-based prioritization.</li>
               <li>Achieved 98%+ traveler satisfaction across critical escalations through strong case ownership and resolution discipline.</li>
-              <li>Established escalation frameworks that strengthened case ownership, accountability and resolution turnaround.</li>
+              <li>Built the Vrbo vacation-rental escalation process from scratch, with frameworks that strengthened case ownership, accountability and resolution turnaround.</li>
               <li>Managed complex traveler situations requiring urgent intervention, service recovery and stakeholder coordination.</li>
               <li>Coordinated with Legal, Finance, Product, Engineering and Communications on critical traveler and host incidents.</li>
-              <li>Developed Power BI, Salesforce and automated reporting dashboards, including an automated weekly business review, to improve operational visibility and decision-making.</li>
+              <li>Developed Power BI, Salesforce and automated reporting dashboards, including an automated weekly business review, to keep stakeholders updated and improve operational visibility and decision-making.</li>
               <li>Strengthened traveler compensation governance, balancing customer advocacy, payout accuracy and commercial considerations.</li>
               <li>Handled sensitive traveler information and high-value cases with strict confidentiality and governance.</li>
             </ul>
@@ -764,10 +786,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
               <h4>Manager II, Chat &amp; Back-Office Operations</h4>
               <span class="dates num">Dec 2023 – Dec 2024</span>
             </div>
-            <ul class="chips"><li>150+ FTE</li><li>Under 30-second response</li><li>90% adherence</li></ul>
+            <ul class="chips"><li>150+ FTE</li><li>Under 30-second response</li><li>90% adherence</li><li>Back-office and chat escalations launched</li></ul>
             <ul class="bul">
               <li>Led a 150+ FTE multichannel operation through 8 Team Leaders, 5 Supervisors and 2 Assistant Managers.</li>
+              <li>Set up back-office operations to absorb escalation volumes from voice, then launched the chat escalation process.</li>
               <li>Achieved under-30-second response times with 90% adherence.</li>
+              <li>Standardized vendor (BPO) escalation handling, routing supervisor requests to the internal team via voice and chat.</li>
               <li>Introduced workflow improvements and automation that improved response times and operational accuracy.</li>
               <li>Managed service delivery, customer experience, operational performance and workforce efficiency; strengthened quality governance and back-office action controls.</li>
             </ul>
@@ -778,9 +802,10 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
               <h4>Traveler Service Supervisor</h4>
               <span class="dates num">Jan 2022 – Dec 2023</span>
             </div>
-            <ul class="chips"><li>10+ global partner sites</li></ul>
+            <ul class="chips"><li>10+ global partner sites</li><li>Escalation processes for flights, hotels, cars and activities</li></ul>
             <ul class="bul">
               <li>Managed frontline traveler service delivery across 10+ global partner sites.</li>
+              <li>Built escalation processes from scratch for flights, hotels, cars and activities, writing SOPs, escalation guidelines and published agent articles for team members to follow.</li>
               <li>Strengthened customer experience, SLA performance, first-contact resolution and operational efficiency.</li>
               <li>Supported complex traveler escalations and service recovery through structured coordination and follow-through.</li>
             </ul>
@@ -943,7 +968,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <h3>Roles I'm open to</h3>
         <ul>
           <li><svg class="icon"><use href="#i-check"/></svg>Operations Manager or Senior Manager, Operations</li>
-          <li><svg class="icon"><use href="#i-check"/></svg>Customer experience and escalations leadership</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Customer experience, escalations and vendor management leadership</li>
           <li><svg class="icon"><use href="#i-check"/></svg>Travel, OTA and hospitality operations leadership</li>
         </ul>
       </div>
